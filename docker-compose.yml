@@ -1,0 +1,37 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: bharatvoyage
+      POSTGRES_USER: bharat
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bharat -d bharatvoyage"]
+      interval: 5s
+      retries: 10
+  chroma:
+    image: chromadb/chroma:latest
+    volumes: [chromadata:/data]
+    ports: ["8001:8000"]
+  neo4j:
+    image: neo4j:5
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?set NEO4J_PASSWORD in .env}
+    ports: ["7474:7474", "7687:7687"]
+    volumes: [neo4jdata:/data]
+  api:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://bharat:${POSTGRES_PASSWORD}@postgres:5432/bharatvoyage
+      CHROMA_URL: http://chroma:8000
+      NEO4J_URI: bolt://neo4j:7687
+      TRACE_DIR: /srv/traces
+    volumes: ["./traces:/srv/traces"]
+    ports: ["8000:8000"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      chroma: {condition: service_started}
+      neo4j: {condition: service_started}
+volumes: {pgdata: {}, chromadata: {}, neo4jdata: {}}
