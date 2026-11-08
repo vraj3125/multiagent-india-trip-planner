@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+traces/*.jsonl
+node_modules/
+apis.txt
+.env.*
+!.env.example
+*.pyc
+traces-test/
+/0
+scratch_*.py
