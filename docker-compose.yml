@@ -1,4 +1,4 @@
-services:
+﻿services:
   postgres:
     image: postgis/postgis:16-3.4
     environment:
@@ -21,7 +21,9 @@ services:
     ports: ["7474:7474", "7687:7687"]
     volumes: [neo4jdata:/data]
   api:
-    build: ./backend
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
     env_file: .env
     environment:
       DATABASE_URL: postgresql+asyncpg://bharat:${POSTGRES_PASSWORD}@postgres:5432/bharatvoyage
@@ -35,3 +37,4 @@ services:
       chroma: {condition: service_started}
       neo4j: {condition: service_started}
 volumes: {pgdata: {}, chromadata: {}, neo4jdata: {}}
+

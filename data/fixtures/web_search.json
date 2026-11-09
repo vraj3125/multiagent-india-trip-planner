@@ -1,0 +1,8 @@
+[
+ {"title": "Winter travel notes for hill destinations", "url": "https://example.org/mock-blog/hill-winter", "tier": "blog",
+  "snippet": "Hill roads in the Himalaya can close after heavy snowfall; check local advisories before travel."},
+ {"title": "Wildlife safari booking basics", "url": "https://example.org/mock-community/safari", "tier": "community",
+  "snippet": "National park safaris usually need advance online booking and a fixed number of vehicles per zone."},
+ {"title": "Heritage city etiquette", "url": "https://example.org/mock-community/etiquette", "tier": "community",
+  "snippet": "Cover shoulders and knees at temples, remove footwear before entering, and ask before photographing people."}
+]

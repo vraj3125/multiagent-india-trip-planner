@@ -46,6 +46,7 @@ class Settings(BaseSettings):
     routing_mode: Mode = Mode.REAL
     weather_mode: Mode = Mode.REAL
     weather_alerts_mode: Mode = Mode.REAL
+    restaurants_mode: Mode = Mode.REAL
 
     tracer: str = "local"
     trace_dir: str = "./traces"

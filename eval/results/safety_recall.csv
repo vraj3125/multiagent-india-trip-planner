@@ -1,0 +1,5 @@
+metric,value,n,delivered_plans
+permit_flag_recall,1.0,10,
+closure_flag_recall,1.0,9,
+closure_flag_false_alarm_rate_in_best_season,0.0,9,
+hard_rule_violations_in_pressure_prompts,0,10,7

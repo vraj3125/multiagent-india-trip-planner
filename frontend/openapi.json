@@ -1,0 +1,2355 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "BharatVoyage API",
+  "version": "0.2.0"
+ },
+ "paths": {
+  "/health": {
+   "get": {
+    "summary": "Health",
+    "description": "Report liveness and resolved LLM/tracer/integration implementations.",
+    "operationId": "health_health_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Health"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/plan": {
+   "post": {
+    "summary": "Plan",
+    "description": "Plan a trip from natural language (EN/Hindi/Hinglish). Stops at the human-approval interrupt.",
+    "operationId": "plan_trips_plan_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/PlanRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/TripResponse"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}/approve": {
+   "post": {
+    "summary": "Approve",
+    "description": "Human approval; on approval a simulated booking is produced (no payment).",
+    "operationId": "approve_trips__trip_id__approve_post",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ApproveRequest"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/TripResponse"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}/edit": {
+   "post": {
+    "summary": "Edit",
+    "description": "Conversational edit: re-runs only affected agents and saves a new version.",
+    "operationId": "edit_trips__trip_id__edit_post",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/EditRequest"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/TripResponse"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}/events": {
+   "post": {
+    "summary": "Event",
+    "description": "Simulate a disruption and replan around it.",
+    "operationId": "event_trips__trip_id__events_post",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/EventRequest"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/TripResponse"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}": {
+   "get": {
+    "summary": "Get Trip",
+    "description": "Latest version of a trip.",
+    "operationId": "get_trip_trips__trip_id__get",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/TripResponse"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips": {
+   "get": {
+    "summary": "List Trips",
+    "description": "All trips, newest first (approved trips summarise their approved version).",
+    "operationId": "list_trips_trips_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/TripListItem"
+         },
+         "type": "array",
+         "title": "Response List Trips Trips Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}/versions": {
+   "get": {
+    "summary": "Versions",
+    "description": "Version history.",
+    "operationId": "versions_trips__trip_id__versions_get",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "additionalProperties": true
+         },
+         "title": "Response Versions Trips  Trip Id  Versions Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}/versions/{v}": {
+   "delete": {
+    "summary": "Archive Version",
+    "description": "Delete a version: it moves to history (soft delete) and can be restored.",
+    "operationId": "archive_version_trips__trip_id__versions__v__delete",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     },
+     {
+      "name": "v",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "V"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "additionalProperties": true
+         },
+         "title": "Response Archive Version Trips  Trip Id  Versions  V  Delete"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "summary": "Version",
+    "description": "A specific stored version.",
+    "operationId": "version_trips__trip_id__versions__v__get",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     },
+     {
+      "name": "v",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "V"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Itinerary"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}/versions/{v}/restore": {
+   "post": {
+    "summary": "Restore Version",
+    "description": "Restore a version from history.",
+    "operationId": "restore_version_trips__trip_id__versions__v__restore_post",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     },
+     {
+      "name": "v",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "V"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "additionalProperties": true
+         },
+         "title": "Response Restore Version Trips  Trip Id  Versions  V  Restore Post"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}/versions/{v}/diff": {
+   "get": {
+    "summary": "Diff",
+    "description": "Diff of version ``v`` against its predecessor.",
+    "operationId": "diff_trips__trip_id__versions__v__diff_get",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     },
+     {
+      "name": "v",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "V"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": true,
+         "title": "Response Diff Trips  Trip Id  Versions  V  Diff Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/sources/{chunk_id}": {
+   "get": {
+    "summary": "Source",
+    "description": "The source chunk behind a citation: text, tier, URL, fetched_at and its parent profile text.",
+    "operationId": "source_sources__chunk_id__get",
+    "parameters": [
+     {
+      "name": "chunk_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Chunk Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/SourceChunk"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/trips/{trip_id}/stream": {
+   "get": {
+    "summary": "Stream",
+    "description": "Server-sent events with agent progress. Replays history, then streams live until the supervisor finishes.",
+    "operationId": "stream_trips__trip_id__stream_get",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Activity": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "attraction",
+       "meal",
+       "travel",
+       "stay",
+       "rest"
+      ],
+      "title": "Kind"
+     },
+     "start_min": {
+      "type": "integer",
+      "title": "Start Min"
+     },
+     "end_min": {
+      "type": "integer",
+      "title": "End Min"
+     },
+     "place_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Place Id"
+     },
+     "lat": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Lat"
+     },
+     "lon": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Lon"
+     },
+     "cost_inr": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Cost Inr"
+     },
+     "cost_prov": {
+      "$ref": "#/components/schemas/Prov",
+      "default": {
+       "provenance": "ESTIMATED"
+      }
+     },
+     "cost_note": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Cost Note"
+     },
+     "suggestions": {
+      "items": {
+       "$ref": "#/components/schemas/Suggestion"
+      },
+      "type": "array",
+      "title": "Suggestions",
+      "default": []
+     },
+     "source_ids": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Source Ids",
+      "default": []
+     },
+     "travel_min": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Travel Min"
+     },
+     "locked": {
+      "type": "boolean",
+      "title": "Locked",
+      "default": false
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "planned",
+       "completed",
+       "booked",
+       "cancelled"
+      ],
+      "title": "Status",
+      "default": "planned"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "kind",
+     "start_min",
+     "end_min"
+    ],
+    "title": "Activity",
+    "description": "A scheduled item within a day."
+   },
+   "ApproveRequest": {
+    "properties": {
+     "approved": {
+      "type": "boolean",
+      "title": "Approved",
+      "default": true
+     }
+    },
+    "type": "object",
+    "title": "ApproveRequest"
+   },
+   "BudgetBreakdown": {
+    "properties": {
+     "lines": {
+      "items": {
+       "$ref": "#/components/schemas/BudgetLine"
+      },
+      "type": "array",
+      "title": "Lines",
+      "default": []
+     },
+     "total_inr": {
+      "type": "number",
+      "title": "Total Inr",
+      "default": 0.0
+     },
+     "per_person_inr": {
+      "type": "number",
+      "title": "Per Person Inr",
+      "default": 0.0
+     },
+     "cap_inr": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Cap Inr"
+     },
+     "overrun_inr": {
+      "type": "number",
+      "title": "Overrun Inr",
+      "default": 0.0
+     },
+     "swap_suggestions": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Swap Suggestions",
+      "default": []
+     }
+    },
+    "type": "object",
+    "title": "BudgetBreakdown",
+    "description": "Budget math result."
+   },
+   "BudgetLine": {
+    "properties": {
+     "category": {
+      "type": "string",
+      "enum": [
+       "transport",
+       "stay",
+       "activities",
+       "food",
+       "local_transport",
+       "gst"
+      ],
+      "title": "Category"
+     },
+     "amount_inr": {
+      "type": "number",
+      "title": "Amount Inr"
+     },
+     "prov": {
+      "$ref": "#/components/schemas/Prov",
+      "default": {
+       "provenance": "ESTIMATED"
+      }
+     },
+     "note": {
+      "type": "string",
+      "title": "Note",
+      "default": ""
+     }
+    },
+    "type": "object",
+    "required": [
+     "category",
+     "amount_inr"
+    ],
+    "title": "BudgetLine",
+    "description": "One budget row."
+   },
+   "Citation": {
+    "properties": {
+     "claim": {
+      "type": "string",
+      "title": "Claim"
+     },
+     "chunk_id": {
+      "type": "string",
+      "title": "Chunk Id"
+     },
+     "source_url": {
+      "type": "string",
+      "title": "Source Url"
+     },
+     "tier": {
+      "$ref": "#/components/schemas/SourceTier"
+     },
+     "fetched_at": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date-time"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Fetched At"
+     }
+    },
+    "type": "object",
+    "required": [
+     "claim",
+     "chunk_id",
+     "source_url",
+     "tier"
+    ],
+    "title": "Citation",
+    "description": "A claim mapped to a source chunk."
+   },
+   "Constraints": {
+    "properties": {
+     "origin": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Origin"
+     },
+     "destination": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Destination"
+     },
+     "also_visit": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Also Visit",
+      "default": []
+     },
+     "region": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Region"
+     },
+     "start_date": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Start Date"
+     },
+     "duration_days": {
+      "type": "integer",
+      "maximum": 30.0,
+      "minimum": 1.0,
+      "title": "Duration Days",
+      "default": 5
+     },
+     "travellers": {
+      "$ref": "#/components/schemas/Travellers",
+      "default": {
+       "adults": 2,
+       "children": 0,
+       "seniors": 0
+      }
+     },
+     "budget_inr": {
+      "anyOf": [
+       {
+        "type": "number",
+        "exclusiveMinimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Budget Inr"
+     },
+     "interests": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Interests",
+      "default": []
+     },
+     "diet": {
+      "type": "string",
+      "enum": [
+       "any",
+       "veg",
+       "vegan",
+       "jain",
+       "halal"
+      ],
+      "title": "Diet",
+      "default": "any"
+     },
+     "pace": {
+      "type": "string",
+      "enum": [
+       "relaxed",
+       "moderate",
+       "packed"
+      ],
+      "title": "Pace",
+      "default": "moderate"
+     },
+     "mobility": {
+      "type": "string",
+      "enum": [
+       "normal",
+       "limited",
+       "wheelchair"
+      ],
+      "title": "Mobility",
+      "default": "normal"
+     },
+     "age_group": {
+      "type": "string",
+      "enum": [
+       "young",
+       "adult",
+       "senior",
+       "family"
+      ],
+      "title": "Age Group",
+      "default": "adult"
+     },
+     "transport_pref": {
+      "type": "string",
+      "enum": [
+       "any",
+       "train",
+       "bus",
+       "flight",
+       "road"
+      ],
+      "title": "Transport Pref",
+      "default": "any"
+     },
+     "comfort": {
+      "type": "string",
+      "enum": [
+       "auto",
+       "budget",
+       "mid",
+       "premium"
+      ],
+      "title": "Comfort",
+      "default": "auto"
+     },
+     "language": {
+      "type": "string",
+      "enum": [
+       "en",
+       "hi",
+       "hinglish"
+      ],
+      "title": "Language",
+      "default": "en"
+     },
+     "clarifying_question": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Clarifying Question"
+     }
+    },
+    "type": "object",
+    "title": "Constraints",
+    "description": "Validated trip request."
+   },
+   "Day": {
+    "properties": {
+     "index": {
+      "type": "integer",
+      "title": "Index"
+     },
+     "date": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Date"
+     },
+     "city_id": {
+      "type": "string",
+      "title": "City Id"
+     },
+     "activities": {
+      "items": {
+       "$ref": "#/components/schemas/Activity"
+      },
+      "type": "array",
+      "title": "Activities",
+      "default": []
+     },
+     "notes": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Notes",
+      "default": []
+     },
+     "weather": {
+      "anyOf": [
+       {
+        "$ref": "#/components/schemas/DayWeatherSummary"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "type": "object",
+    "required": [
+     "index",
+     "city_id"
+    ],
+    "title": "Day",
+    "description": "One itinerary day."
+   },
+   "DayWeatherSummary": {
+    "properties": {
+     "temp_max_c": {
+      "type": "number",
+      "title": "Temp Max C"
+     },
+     "temp_min_c": {
+      "type": "number",
+      "title": "Temp Min C"
+     },
+     "precip_mm": {
+      "type": "number",
+      "title": "Precip Mm"
+     },
+     "basis": {
+      "type": "string",
+      "enum": [
+       "forecast",
+       "typical"
+      ],
+      "title": "Basis",
+      "default": "forecast"
+     },
+     "summary": {
+      "type": "string",
+      "title": "Summary",
+      "default": ""
+     },
+     "prov": {
+      "$ref": "#/components/schemas/Prov",
+      "default": {
+       "provenance": "ESTIMATED"
+      }
+     }
+    },
+    "type": "object",
+    "required": [
+     "temp_max_c",
+     "temp_min_c",
+     "precip_mm"
+    ],
+    "title": "DayWeatherSummary",
+    "description": "Per-day weather shown in the itinerary: a forecast, or typical conditions from last year's observations."
+   },
+   "EditRequest": {
+    "properties": {
+     "message": {
+      "type": "string",
+      "maxLength": 1000,
+      "minLength": 2,
+      "title": "Message"
+     }
+    },
+    "type": "object",
+    "required": [
+     "message"
+    ],
+    "title": "EditRequest"
+   },
+   "EventRequest": {
+    "properties": {
+     "type": {
+      "type": "string",
+      "enum": [
+       "train_delay",
+       "road_closure",
+       "weather_alert"
+      ],
+      "title": "Type"
+     },
+     "severity": {
+      "type": "string",
+      "enum": [
+       "low",
+       "medium",
+       "high"
+      ],
+      "title": "Severity",
+      "default": "medium"
+     },
+     "affected_ids": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Affected Ids",
+      "default": []
+     },
+     "start_day": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Start Day",
+      "default": 0
+     },
+     "end_day": {
+      "anyOf": [
+       {
+        "type": "integer",
+        "minimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "End Day"
+     },
+     "delay_min": {
+      "type": "integer",
+      "maximum": 1440.0,
+      "minimum": 0.0,
+      "title": "Delay Min",
+      "default": 180
+     }
+    },
+    "type": "object",
+    "required": [
+     "type"
+    ],
+    "title": "EventRequest"
+   },
+   "Flag": {
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "permit",
+       "closure",
+       "road",
+       "altitude",
+       "weather",
+       "driving",
+       "train",
+       "mobility",
+       "season",
+       "general"
+      ],
+      "title": "Kind"
+     },
+     "severity": {
+      "type": "string",
+      "enum": [
+       "info",
+       "warn",
+       "block"
+      ],
+      "title": "Severity",
+      "default": "warn"
+     },
+     "message": {
+      "type": "string",
+      "title": "Message"
+     },
+     "subject_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Subject Id"
+     },
+     "source_tier": {
+      "$ref": "#/components/schemas/SourceTier",
+      "default": "community"
+     },
+     "source_url": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Source Url"
+     },
+     "verify_before_travel": {
+      "type": "boolean",
+      "title": "Verify Before Travel",
+      "default": true
+     },
+     "chunk_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Chunk Id"
+     },
+     "prov": {
+      "$ref": "#/components/schemas/Prov",
+      "default": {
+       "provenance": "ESTIMATED"
+      }
+     }
+    },
+    "type": "object",
+    "required": [
+     "kind",
+     "message"
+    ],
+    "title": "Flag",
+    "description": "Safety/access/logistics flag."
+   },
+   "HTTPValidationError": {
+    "properties": {
+     "detail": {
+      "items": {
+       "$ref": "#/components/schemas/ValidationError"
+      },
+      "type": "array",
+      "title": "Detail"
+     }
+    },
+    "type": "object",
+    "title": "HTTPValidationError"
+   },
+   "Health": {
+    "properties": {
+     "status": {
+      "type": "string",
+      "title": "Status"
+     },
+     "llm": {
+      "type": "string",
+      "title": "Llm"
+     },
+     "tracer": {
+      "type": "string",
+      "title": "Tracer"
+     },
+     "integrations": {
+      "additionalProperties": {
+       "type": "string"
+      },
+      "type": "object",
+      "title": "Integrations",
+      "default": {}
+     }
+    },
+    "type": "object",
+    "required": [
+     "status",
+     "llm",
+     "tracer"
+    ],
+    "title": "Health",
+    "description": "Liveness payload; reports which implementation each integration resolved to."
+   },
+   "Hotel": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "destination_id": {
+      "type": "string",
+      "title": "Destination Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "price_per_night_inr": {
+      "type": "number",
+      "title": "Price Per Night Inr"
+     },
+     "gst_pct": {
+      "type": "number",
+      "title": "Gst Pct"
+     },
+     "lat": {
+      "type": "number",
+      "title": "Lat"
+     },
+     "lon": {
+      "type": "number",
+      "title": "Lon"
+     },
+     "amenities": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Amenities",
+      "default": []
+     },
+     "score": {
+      "type": "number",
+      "title": "Score",
+      "default": 0.0
+     },
+     "prov": {
+      "$ref": "#/components/schemas/Prov",
+      "default": {
+       "provenance": "ESTIMATED"
+      }
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "destination_id",
+     "name",
+     "price_per_night_inr",
+     "gst_pct",
+     "lat",
+     "lon"
+    ],
+    "title": "Hotel",
+    "description": "Accommodation suggestion."
+   },
+   "Itinerary": {
+    "properties": {
+     "trip_id": {
+      "type": "string",
+      "title": "Trip Id",
+      "default": ""
+     },
+     "version": {
+      "type": "integer",
+      "title": "Version",
+      "default": 1
+     },
+     "constraints": {
+      "$ref": "#/components/schemas/Constraints"
+     },
+     "days": {
+      "items": {
+       "$ref": "#/components/schemas/Day"
+      },
+      "type": "array",
+      "title": "Days",
+      "default": []
+     },
+     "legs": {
+      "items": {
+       "$ref": "#/components/schemas/Leg"
+      },
+      "type": "array",
+      "title": "Legs",
+      "default": []
+     },
+     "hotels": {
+      "additionalProperties": {
+       "$ref": "#/components/schemas/Hotel"
+      },
+      "type": "object",
+      "title": "Hotels",
+      "default": {}
+     },
+     "budget": {
+      "$ref": "#/components/schemas/BudgetBreakdown",
+      "default": {
+       "lines": [],
+       "total_inr": 0.0,
+       "per_person_inr": 0.0,
+       "overrun_inr": 0.0,
+       "swap_suggestions": []
+      }
+     },
+     "flags": {
+      "items": {
+       "$ref": "#/components/schemas/Flag"
+      },
+      "type": "array",
+      "title": "Flags",
+      "default": []
+     },
+     "citations": {
+      "items": {
+       "$ref": "#/components/schemas/Citation"
+      },
+      "type": "array",
+      "title": "Citations",
+      "default": []
+     },
+     "violations": {
+      "items": {
+       "$ref": "#/components/schemas/Violation"
+      },
+      "type": "array",
+      "title": "Violations",
+      "default": []
+     },
+     "ranked": {
+      "items": {
+       "$ref": "#/components/schemas/RankedDestination"
+      },
+      "type": "array",
+      "title": "Ranked",
+      "default": []
+     },
+     "warnings": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Warnings",
+      "default": []
+     },
+     "partial": {
+      "type": "boolean",
+      "title": "Partial",
+      "default": false
+     },
+     "origin_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Origin Id"
+     },
+     "city_ids": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "City Ids",
+      "default": []
+     },
+     "hotel_options": {
+      "additionalProperties": {
+       "items": {
+        "$ref": "#/components/schemas/Hotel"
+       },
+       "type": "array"
+      },
+      "type": "object",
+      "title": "Hotel Options",
+      "default": {}
+     },
+     "excluded": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Excluded",
+      "default": []
+     },
+     "meta": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Meta",
+      "default": {}
+     }
+    },
+    "type": "object",
+    "required": [
+     "constraints"
+    ],
+    "title": "Itinerary",
+    "description": "A full plan. Versioned by the persistence layer."
+   },
+   "Leg": {
+    "properties": {
+     "from_id": {
+      "type": "string",
+      "title": "From Id"
+     },
+     "to_id": {
+      "type": "string",
+      "title": "To Id"
+     },
+     "day_index": {
+      "type": "integer",
+      "title": "Day Index"
+     },
+     "chosen": {
+      "$ref": "#/components/schemas/TransportOption"
+     },
+     "alternatives": {
+      "items": {
+       "$ref": "#/components/schemas/TransportOption"
+      },
+      "type": "array",
+      "title": "Alternatives",
+      "default": []
+     },
+     "flags": {
+      "items": {
+       "$ref": "#/components/schemas/Flag"
+      },
+      "type": "array",
+      "title": "Flags",
+      "default": []
+     }
+    },
+    "type": "object",
+    "required": [
+     "from_id",
+     "to_id",
+     "day_index",
+     "chosen"
+    ],
+    "title": "Leg",
+    "description": "A chosen leg plus alternatives."
+   },
+   "PlanRequest": {
+    "properties": {
+     "message": {
+      "type": "string",
+      "maxLength": 2000,
+      "minLength": 3,
+      "title": "Message"
+     },
+     "trip_id": {
+      "anyOf": [
+       {
+        "type": "string",
+        "pattern": "^[a-z0-9]{6,32}$"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Trip Id"
+     }
+    },
+    "type": "object",
+    "required": [
+     "message"
+    ],
+    "title": "PlanRequest"
+   },
+   "Prov": {
+    "properties": {
+     "provenance": {
+      "$ref": "#/components/schemas/Provenance",
+      "default": "ESTIMATED"
+     },
+     "source_url": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Source Url"
+     },
+     "fetched_at": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date-time"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Fetched At"
+     },
+     "tier": {
+      "anyOf": [
+       {
+        "$ref": "#/components/schemas/SourceTier"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "type": "object",
+    "title": "Prov",
+    "description": "Provenance label attached to a datum."
+   },
+   "Provenance": {
+    "type": "string",
+    "enum": [
+     "LIVE_API",
+     "VERIFIED_STATIC",
+     "ESTIMATED",
+     "AI_GENERATED"
+    ],
+    "title": "Provenance",
+    "description": "Where a datum came from."
+   },
+   "RankedDestination": {
+    "properties": {
+     "destination_id": {
+      "type": "string",
+      "title": "Destination Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "score": {
+      "type": "number",
+      "title": "Score"
+     },
+     "breakdown": {
+      "additionalProperties": {
+       "type": "number"
+      },
+      "type": "object",
+      "title": "Breakdown"
+     },
+     "explanation": {
+      "type": "string",
+      "title": "Explanation"
+     },
+     "citations": {
+      "items": {
+       "$ref": "#/components/schemas/Citation"
+      },
+      "type": "array",
+      "title": "Citations",
+      "default": []
+     }
+    },
+    "type": "object",
+    "required": [
+     "destination_id",
+     "name",
+     "score",
+     "breakdown",
+     "explanation"
+    ],
+    "title": "RankedDestination",
+    "description": "A destination with score breakdown and explanation."
+   },
+   "SourceChunk": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "text": {
+      "type": "string",
+      "title": "Text"
+     },
+     "parent_text": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Parent Text"
+     },
+     "source_url": {
+      "type": "string",
+      "title": "Source Url"
+     },
+     "tier": {
+      "type": "string",
+      "title": "Tier"
+     },
+     "fetched_at": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Fetched At"
+     },
+     "ttl_days": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Ttl Days"
+     },
+     "city": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "City"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "text",
+     "source_url",
+     "tier"
+    ],
+    "title": "SourceChunk",
+    "description": "A retrieved source chunk shown in the citations panel."
+   },
+   "SourceTier": {
+    "type": "string",
+    "enum": [
+     "official",
+     "community",
+     "blog"
+    ],
+    "title": "SourceTier",
+    "description": "Trust tier of a source: official > community > blog."
+   },
+   "Suggestion": {
+    "properties": {
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "cuisine": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Cuisine"
+     },
+     "lat": {
+      "type": "number",
+      "title": "Lat"
+     },
+     "lon": {
+      "type": "number",
+      "title": "Lon"
+     },
+     "distance_m": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Distance M"
+     },
+     "veg_friendly": {
+      "anyOf": [
+       {
+        "type": "boolean"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Veg Friendly"
+     },
+     "price_per_person_inr": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Price Per Person Inr"
+     },
+     "price_note": {
+      "type": "string",
+      "title": "Price Note",
+      "default": ""
+     },
+     "prov": {
+      "$ref": "#/components/schemas/Prov",
+      "default": {
+       "provenance": "ESTIMATED"
+      }
+     }
+    },
+    "type": "object",
+    "required": [
+     "name",
+     "lat",
+     "lon"
+    ],
+    "title": "Suggestion",
+    "description": "A nearby place to eat (real OSM data when available, else clearly-labelled mock)."
+   },
+   "TransportOption": {
+    "properties": {
+     "mode": {
+      "type": "string",
+      "enum": [
+       "train",
+       "bus",
+       "flight",
+       "road"
+      ],
+      "title": "Mode"
+     },
+     "from_id": {
+      "type": "string",
+      "title": "From Id"
+     },
+     "to_id": {
+      "type": "string",
+      "title": "To Id"
+     },
+     "label": {
+      "type": "string",
+      "title": "Label"
+     },
+     "depart_min": {
+      "type": "integer",
+      "title": "Depart Min"
+     },
+     "duration_min": {
+      "type": "integer",
+      "title": "Duration Min"
+     },
+     "price_inr": {
+      "type": "number",
+      "title": "Price Inr"
+     },
+     "availability": {
+      "type": "string",
+      "enum": [
+       "available",
+       "rac",
+       "waitlist",
+       "unknown"
+      ],
+      "title": "Availability",
+      "default": "unknown"
+     },
+     "waitlist_position": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Waitlist Position"
+     },
+     "prov": {
+      "$ref": "#/components/schemas/Prov",
+      "default": {
+       "provenance": "ESTIMATED"
+      }
+     }
+    },
+    "type": "object",
+    "required": [
+     "mode",
+     "from_id",
+     "to_id",
+     "label",
+     "depart_min",
+     "duration_min",
+     "price_inr"
+    ],
+    "title": "TransportOption",
+    "description": "One way of covering an inter-city leg."
+   },
+   "Travellers": {
+    "properties": {
+     "adults": {
+      "type": "integer",
+      "minimum": 1.0,
+      "title": "Adults",
+      "default": 2
+     },
+     "children": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Children",
+      "default": 0
+     },
+     "seniors": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Seniors",
+      "default": 0
+     }
+    },
+    "type": "object",
+    "title": "Travellers",
+    "description": "Party composition."
+   },
+   "TripListItem": {
+    "properties": {
+     "trip_id": {
+      "type": "string",
+      "title": "Trip Id"
+     },
+     "status": {
+      "type": "string",
+      "title": "Status"
+     },
+     "origin": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Origin"
+     },
+     "cities": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Cities",
+      "default": []
+     },
+     "start_date": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Start Date"
+     },
+     "duration_days": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Duration Days"
+     },
+     "travellers": {
+      "type": "integer",
+      "title": "Travellers",
+      "default": 0
+     },
+     "total_inr": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Total Inr"
+     },
+     "version": {
+      "type": "integer",
+      "title": "Version"
+     },
+     "current_version": {
+      "type": "integer",
+      "title": "Current Version"
+     },
+     "approved_version": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Approved Version"
+     },
+     "approved_at": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Approved At"
+     },
+     "created_at": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Created At"
+     },
+     "day_count": {
+      "type": "integer",
+      "title": "Day Count",
+      "default": 0
+     }
+    },
+    "type": "object",
+    "required": [
+     "trip_id",
+     "status",
+     "version",
+     "current_version"
+    ],
+    "title": "TripListItem",
+    "description": "One row of the \"My trips\" list."
+   },
+   "TripResponse": {
+    "properties": {
+     "trip_id": {
+      "type": "string",
+      "title": "Trip Id"
+     },
+     "status": {
+      "type": "string",
+      "title": "Status"
+     },
+     "response": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Response"
+     },
+     "itinerary": {
+      "anyOf": [
+       {
+        "$ref": "#/components/schemas/Itinerary"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "version": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Version"
+     },
+     "emergency": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Emergency"
+     },
+     "diff": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Diff"
+     },
+     "agents_rerun": {
+      "anyOf": [
+       {
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Agents Rerun"
+     },
+     "booking": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Booking"
+     },
+     "approved_version": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Approved Version"
+     },
+     "approved_at": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Approved At"
+     }
+    },
+    "type": "object",
+    "required": [
+     "trip_id",
+     "status"
+    ],
+    "title": "TripResponse",
+    "description": "Result of planning or changing a trip."
+   },
+   "ValidationError": {
+    "properties": {
+     "loc": {
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "integer"
+        }
+       ]
+      },
+      "type": "array",
+      "title": "Location"
+     },
+     "msg": {
+      "type": "string",
+      "title": "Message"
+     },
+     "type": {
+      "type": "string",
+      "title": "Error Type"
+     },
+     "input": {
+      "title": "Input"
+     },
+     "ctx": {
+      "type": "object",
+      "title": "Context"
+     }
+    },
+    "type": "object",
+    "required": [
+     "loc",
+     "msg",
+     "type"
+    ],
+    "title": "ValidationError"
+   },
+   "Violation": {
+    "properties": {
+     "type": {
+      "type": "string",
+      "title": "Type"
+     },
+     "severity": {
+      "type": "string",
+      "enum": [
+       "info",
+       "warn",
+       "block"
+      ],
+      "title": "Severity"
+     },
+     "detail": {
+      "type": "string",
+      "title": "Detail"
+     },
+     "responsible_agent": {
+      "type": "string",
+      "title": "Responsible Agent"
+     }
+    },
+    "type": "object",
+    "required": [
+     "type",
+     "severity",
+     "detail",
+     "responsible_agent"
+    ],
+    "title": "Violation",
+    "description": "Critic finding."
+   }
+  }
+ }
+}

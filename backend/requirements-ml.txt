@@ -1,0 +1,2 @@
+# Optional: real embeddings + cross-encoder reranker (models download from Hugging Face; no key). Pin after checking current docs.
+sentence-transformers

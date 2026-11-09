@@ -1,0 +1,14 @@
+{
+ "budget": [
+  {"suffix": "Budget Inn", "base_inr": 1200, "amenities": ["wifi", "veg_food"], "accessible": false},
+  {"suffix": "Traveller's Lodge", "base_inr": 1600, "amenities": ["wifi", "veg_food", "lift"], "accessible": true}
+ ],
+ "mid": [
+  {"suffix": "Heritage Stay", "base_inr": 3500, "amenities": ["wifi", "restaurant", "veg_food", "lift"], "accessible": true},
+  {"suffix": "Comfort Suites", "base_inr": 4200, "amenities": ["wifi", "restaurant", "lift", "ground_floor_rooms"], "accessible": true}
+ ],
+ "premium": [
+  {"suffix": "Palace Resort", "base_inr": 9000, "amenities": ["wifi", "restaurant", "veg_food", "lift", "spa", "ground_floor_rooms"], "accessible": true},
+  {"suffix": "Grand Residency", "base_inr": 7200, "amenities": ["wifi", "restaurant", "lift", "spa"], "accessible": true}
+ ]
+}

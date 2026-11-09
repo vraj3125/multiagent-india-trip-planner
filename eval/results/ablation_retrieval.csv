@@ -1,0 +1,7 @@
+retriever,recall@5,mrr,queries
+dense_only,0.8931,0.9778,30.0
+bm25_only,0.9292,1.0,30.0
+graph_only,0.5778,0.5694,30.0
+dense+bm25,0.9181,1.0,30.0
+hybrid_no_rerank,0.9569,1.0,30.0
+hybrid_rerank,0.9458,1.0,30.0

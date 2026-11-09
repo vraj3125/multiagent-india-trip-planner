@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: bharatvoyage-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_MODE
+        value: real
+      - key: GEMINI_MODEL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false          # your Vercel URL, e.g. https://xyz.vercel.app
+      - key: ORS_API_KEY
+        sync: false
+      - key: VISUAL_CROSSING_API_KEY
+        sync: false

@@ -11,3 +11,12 @@ apis.txt
 traces-test/
 /0
 scratch_*.py
+
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+bharatvoyage.db
+traces-test/
+backend/traces-test/
+*.db

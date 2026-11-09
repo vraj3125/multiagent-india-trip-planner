@@ -1,0 +1,14 @@
+[
+ {"id": "origin:delhi", "name": "Delhi", "aliases": ["new delhi", "dilli", "ncr", "gurgaon", "gurugram", "noida"], "lat": 28.61, "lon": 77.21},
+ {"id": "origin:mumbai", "name": "Mumbai", "aliases": ["bombay"], "lat": 19.08, "lon": 72.88},
+ {"id": "origin:bengaluru", "name": "Bengaluru", "aliases": ["bangalore"], "lat": 12.97, "lon": 77.59},
+ {"id": "origin:kolkata", "name": "Kolkata", "aliases": ["calcutta"], "lat": 22.57, "lon": 88.36},
+ {"id": "origin:chennai", "name": "Chennai", "aliases": ["madras"], "lat": 13.08, "lon": 80.27},
+ {"id": "origin:hyderabad", "name": "Hyderabad", "aliases": [], "lat": 17.38, "lon": 78.48},
+ {"id": "origin:pune", "name": "Pune", "aliases": [], "lat": 18.52, "lon": 73.86},
+ {"id": "origin:chandigarh", "name": "Chandigarh", "aliases": [], "lat": 30.73, "lon": 76.78},
+ {"id": "origin:lucknow", "name": "Lucknow", "aliases": [], "lat": 26.85, "lon": 80.95},
+ {"id": "origin:surat", "name": "Surat", "aliases": [], "lat": 21.17, "lon": 72.83},
+ {"id": "origin:indore", "name": "Indore", "aliases": [], "lat": 22.72, "lon": 75.86},
+ {"id": "origin:nagpur", "name": "Nagpur", "aliases": [], "lat": 21.15, "lon": 79.09}
+]

@@ -1,0 +1,162 @@
+{
+ "ahmedabad": {
+  "rail": "Ahmedabad Jn",
+  "air": "Ahmedabad"
+ },
+ "bhuj": {
+  "rail": "Bhuj",
+  "air": "Bhuj"
+ },
+ "dhordo": {
+  "rail": null,
+  "air": "Bhuj"
+ },
+ "dwarka": {
+  "rail": "Dwarka",
+  "air": "Jamnagar"
+ },
+ "somnath": {
+  "rail": "Veraval",
+  "air": "Diu"
+ },
+ "gir": {
+  "rail": "Junagadh Jn",
+  "air": "Diu"
+ },
+ "vadodara": {
+  "rail": "Vadodara Jn",
+  "air": "Vadodara"
+ },
+ "kevadia": {
+  "rail": "Ekta Nagar",
+  "air": "Vadodara"
+ },
+ "saputara": {
+  "rail": null,
+  "air": "Surat"
+ },
+ "junagadh": {
+  "rail": "Junagadh Jn",
+  "air": "Diu"
+ },
+ "jaipur": {
+  "rail": "Jaipur Jn",
+  "air": "Jaipur"
+ },
+ "jodhpur": {
+  "rail": "Jodhpur Jn",
+  "air": "Jodhpur"
+ },
+ "udaipur": {
+  "rail": "Udaipur City",
+  "air": "Udaipur"
+ },
+ "jaisalmer": {
+  "rail": "Jaisalmer",
+  "air": "Jaisalmer"
+ },
+ "bikaner": {
+  "rail": "Bikaner Jn",
+  "air": "Jodhpur"
+ },
+ "pushkar": {
+  "rail": "Ajmer Jn",
+  "air": "Jaipur"
+ },
+ "mount_abu": {
+  "rail": "Abu Road",
+  "air": "Udaipur"
+ },
+ "ranthambore": {
+  "rail": "Sawai Madhopur",
+  "air": "Jaipur"
+ },
+ "chittorgarh": {
+  "rail": "Chittaurgarh Jn",
+  "air": "Udaipur"
+ },
+ "bundi": {
+  "rail": "Bundi",
+  "air": "Jaipur"
+ },
+ "shimla": {
+  "rail": "Shimla",
+  "air": "Shimla"
+ },
+ "manali": {
+  "rail": null,
+  "air": "Kullu-Manali"
+ },
+ "dharamshala": {
+  "rail": "Pathankot",
+  "air": "Gaggal"
+ },
+ "kasol": {
+  "rail": null,
+  "air": "Bhuntar"
+ },
+ "kaza": {
+  "rail": null,
+  "air": null
+ },
+ "leh": {
+  "rail": null,
+  "air": "Leh"
+ },
+ "nubra": {
+  "rail": null,
+  "air": null
+ },
+ "pangong": {
+  "rail": null,
+  "air": null
+ },
+ "dalhousie": {
+  "rail": "Pathankot",
+  "air": "Gaggal"
+ },
+ "gangtok": {
+  "rail": "New Jalpaiguri",
+  "air": "Bagdogra"
+ },
+ "pelling": {
+  "rail": "New Jalpaiguri",
+  "air": "Bagdogra"
+ },
+ "lachung": {
+  "rail": "New Jalpaiguri",
+  "air": "Bagdogra"
+ },
+ "darjeeling": {
+  "rail": "New Jalpaiguri",
+  "air": "Bagdogra"
+ },
+ "guwahati": {
+  "rail": "Guwahati",
+  "air": "Guwahati"
+ },
+ "kaziranga": {
+  "rail": "Furkating",
+  "air": "Jorhat"
+ },
+ "shillong": {
+  "rail": null,
+  "air": "Shillong"
+ },
+ "cherrapunji": {
+  "rail": null,
+  "air": "Shillong"
+ },
+ "tawang": {
+  "rail": null,
+  "air": "Guwahati"
+ },
+ "majuli": {
+  "rail": "Jorhat",
+  "air": "Jorhat"
+ },
+ "ziro": {
+  "rail": null,
+  "air": "Guwahati"
+ }
+}

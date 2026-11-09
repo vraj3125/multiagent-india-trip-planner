@@ -1,0 +1,11 @@
+metric,value
+constraint_satisfaction_rate (full),1.0
+constraint_field_accuracy (parsing),1.0
+hard_rule_violations on benchmark (target 0),0
+unsupported_claim_rate,0.0
+citation_coverage,1.0
+mean_latency_ms / p95,67.8 / 92.3
+mean_tokens_per_plan,142.2
+est_cost_usd_per_plan,n/a (set COST_USD_PER_1K_IN/OUT)
+replan_success_rate,1.0
+mean_time_to_replan_s,0.042
