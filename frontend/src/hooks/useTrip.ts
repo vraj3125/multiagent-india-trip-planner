@@ -20,13 +20,20 @@ function applyResponse(res: TripResponse, label: string) {
   }
 }
 
+/** The request the planner last asked a clarifying question about; the user's answer is merged into it. */
+let pendingClarify: string | null = null;
+
 export function usePlan() {
   const qc = useQueryClient();
   return useMutation({
     mutationFn: async (message: string) => {
       const id = newTripId();
       useTripStore.setState({ tripId: id, progress: [] });
-      return api.plan(message, id);
+      const prior = pendingClarify;
+      const full = prior && !message.toLowerCase().includes(prior.toLowerCase()) ? `${prior}. ${message}` : message;
+      const res = await api.plan(full, id);
+      pendingClarify = res.status === "clarify" && !res.itinerary ? full : null;
+      return res;
     },
     onSuccess: (res) => {
       applyResponse(res, `Plan ready (version ${res.version}).`);

@@ -84,6 +84,14 @@ def parse_budget(t: str) -> float | None:
     return None
 
 
+def travellers_stated(t: str) -> bool:
+    """True when the text says anything about who is travelling (count, solo, couple, family, kids, parents...)."""
+    return bool(re.search(
+        r"(?:\d+\s*(?:adults?|people|persons|pax|friends|travell?ers|log|kids?|children|child|bacche|bachche|seniors?)|solo|alone|akela|by myself|couple|honeymoon|"
+        r"family|kids?|children|child|bacche|bachche|parents?|mom|dad|mother|father|grandparents?|grandmother|grandfather|senior|seniors|elderly|buzurg|maa|papa|"
+        r"friends|wife|husband|partner|girlfriend|boyfriend|we|us|two of us|three of us|four of us)", t))
+
+
 def parse_travellers(t: str) -> Travellers:
     adults, children, seniors = 2, 0, 0
     if re.search(r"\bsolo\b|\bby myself\b|\balone\b|\bakela\b", t):
@@ -126,8 +134,8 @@ class PreferenceAgent:
 
     name = "preference"
 
-    def __init__(self, kb: KnowledgeBase, places: PlaceRegistry, llm: LLMClient, today: date | None = None) -> None:
-        self._kb, self._places, self._llm = kb, places, llm
+    def __init__(self, kb: KnowledgeBase, places: PlaceRegistry, llm: LLMClient, today: date | None = None, require_details: bool = False) -> None:
+        self._kb, self._places, self._llm, self._require = kb, places, llm, require_details
         self._today = today or date.today()
 
     def _origin(self, t: str) -> str | None:
@@ -153,7 +161,8 @@ class PreferenceAgent:
         else:
             c.region = next((v for k, v in REGION_WORDS.items() if k in t), None)
         c.start_date = parse_dates(t, self._today)
-        c.duration_days = parse_duration(t) or 5
+        duration = parse_duration(t)
+        c.duration_days = duration or 5
         c.budget_inr = parse_budget(t)
         c.travellers = parse_travellers(t)
         c.interests = parse_interests(t)
@@ -192,8 +201,27 @@ class PreferenceAgent:
                 for field in ("destination", "region", "origin"):
                     if not getattr(c, field) and getattr(llm_c, field):
                         setattr(c, field, getattr(llm_c, field))
+        t = _norm(masked_text)
+        asks = {  # field -> (what we need, question fragment)
+            "destination": "which part of India or which place you'd like to visit",
+            "origin": "which city you're starting from",
+            "duration": "how many days you have",
+            "travellers": "who is travelling (adults, kids, seniors)",
+        }
+        need = []
         if not (c.destination or c.region):
-            c.clarifying_question = "Which part of India would you like to visit?"
-        elif not c.origin:
-            c.clarifying_question = "Which city will you start your journey from?"
+            need.append("destination")
+        if not c.origin:
+            need.append("origin")
+        if self._require and parse_duration(t) is None:
+            need.append("duration")
+        if self._require and not travellers_stated(t):
+            need.append("travellers")
+        if need:
+            bits = [asks[n] for n in need]
+            c.missing = need
+            c.clarifying_question = (
+                "Before I plan this, I need a couple of details: " + ", ".join(bits[:-1]) + (" and " if len(bits) > 1 else "") + bits[-1]
+                + ". Just reply with the missing details, for example: \"from Delhi, 4 days, 2 adults\". "
+                  "Budget, dates, diet and interests are optional; mention them if you want them respected exactly.")
         return Constraints.model_validate(c.model_dump())

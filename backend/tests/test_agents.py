@@ -159,3 +159,28 @@ async def test_groundedness_flags_missing_source_and_llm_unsupported(kb):
     details = " ".join(x.detail for x in v)
     assert "Invented Tower" in details and "No Source" in details and "LLM groundedness" in details
     assert all(x.responsible_agent == "research" for x in v)
+
+
+@pytest.fixture
+def strict_pref(kb):
+    return PreferenceAgent(kb, PlaceRegistry(kb.destinations), FakeLLM(), today=TODAY, require_details=True)
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("text,asks", [
+    ("plan my trip from goa to delhi", ["how many days", "who is travelling"]),
+    ("trip to jaipur from delhi", ["how many days", "who is travelling"]),
+    ("4 days jaipur trip from delhi", ["who is travelling"]),
+    ("jaipur from delhi, 2 adults", ["how many days"]),
+    ("4 days jaipur", ["starting from", "who is travelling"]),
+])
+async def test_asks_for_missing_details(strict_pref, text, asks):
+    c = await strict_pref.run(text)
+    assert c.clarifying_question and "?" in c.clarifying_question
+    assert all(a in c.clarifying_question for a in asks)
+
+
+@pytest.mark.asyncio
+async def test_no_question_when_all_details_given(strict_pref):
+    c = await strict_pref.run("4 days Jaipur trip from Delhi, 2 adults")
+    assert c.clarifying_question is None

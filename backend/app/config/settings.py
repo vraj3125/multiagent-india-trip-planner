@@ -61,6 +61,7 @@ class Settings(BaseSettings):
     max_critic_loops: int = Field(default=3, ge=0)
     max_session_tokens: int = Field(default=200_000, ge=1000)
     rate_limit_per_minute: int = Field(default=60, ge=1)
+    require_trip_details: bool = True  # ask for origin, duration and travellers when the request leaves them out
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
 
     def effective_mode(self, mode: Mode, key: str, name: str) -> Mode:

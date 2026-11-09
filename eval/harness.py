@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "backend"))
 for k in ("GEMINI_API_KEY", "ORS_API_KEY", "VISUAL_CROSSING_API_KEY", "GEMINI_MODEL"):
     os.environ[k] = ""
-os.environ.update({"LLM_MODE": "fake", "ROUTING_MODE": "mock", "WEATHER_MODE": "mock", "WEATHER_ALERTS_MODE": "mock", "RESTAURANTS_MODE": "mock"})
+os.environ.update({"LLM_MODE": "fake", "ROUTING_MODE": "mock", "WEATHER_MODE": "mock", "WEATHER_ALERTS_MODE": "mock", "RESTAURANTS_MODE": "mock", "REQUIRE_TRIP_DETAILS": "false"})
 
 from app.agents.critic import deterministic_checks  # noqa: E402
 from app.agents.simulator import simulate_event  # noqa: E402

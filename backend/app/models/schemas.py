@@ -77,6 +77,8 @@ class Constraints(BaseModel):
     comfort: Literal["auto", "budget", "mid", "premium"] = "auto"
     language: Literal["en", "hi", "hinglish"] = "en"
     clarifying_question: str | None = None
+    explicit: list[str] = []  # fields the user actually stated (the rest are defaults)
+    missing: list[str] = []  # fields we still need before planning: destination | origin | duration | travellers
 
     @property
     def end_date(self) -> date | None:
@@ -342,6 +344,17 @@ class Violation(BaseModel):
     responsible_agent: str
 
 
+class RequestCheck(BaseModel):
+    """One line of the "does the plan match what you asked for" report."""
+
+    field: str
+    label: str
+    requested: str
+    delivered: str
+    status: Literal["met", "adjusted", "unmet", "assumed"]
+    note: str = ""
+
+
 class Itinerary(BaseModel):
     """A full plan. Versioned by the persistence layer."""
 
@@ -363,6 +376,7 @@ class Itinerary(BaseModel):
     hotel_options: dict[str, list[Hotel]] = {}
     excluded: list[str] = []
     meta: dict[str, Any] = {}
+    request_check: list[RequestCheck] = []
 
 
 class DisruptionEvent(BaseModel):

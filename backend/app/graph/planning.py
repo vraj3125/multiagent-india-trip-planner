@@ -98,7 +98,7 @@ def build_deps(settings: Settings, config: PlannerConfig | None = None, llm: LLM
     llm = InstrumentedLLM(llm or build_llm(settings), tracer, settings.max_session_tokens)
     integ = integrations or build_integrations(settings, kb.destinations)
     retriever = HybridRetriever(kb, cfg.retrieval)
-    return Deps(settings, cfg, kb, retriever, integ, llm, tracer, PreferenceAgent(kb, integ.places, llm),
+    return Deps(settings, cfg, kb, retriever, integ, llm, tracer, PreferenceAgent(kb, integ.places, llm, require_details=settings.require_trip_details),
                 ResearchAgent(retriever, llm, sanitize=cfg.use_guards), SafetyAgent(integ), LogisticsAgent(integ), StayAgent(integ), ScopeGuard(kb.destinations))
 
 
