@@ -87,9 +87,9 @@ def parse_budget(t: str) -> float | None:
 def travellers_stated(t: str) -> bool:
     """True when the text says anything about who is travelling (count, solo, couple, family, kids, parents...)."""
     return bool(re.search(
-        r"(?:\d+\s*(?:adults?|people|persons|pax|friends|travell?ers|log|kids?|children|child|bacche|bachche|seniors?)|solo|alone|akela|by myself|couple|honeymoon|"
+        r"\b(?:\d+\s*(?:adults?|people|persons|pax|friends|travell?ers|log|kids?|children|child|bacche|bachche|seniors?)|solo|alone|akela|by myself|couple|honeymoon|"
         r"family|kids?|children|child|bacche|bachche|parents?|mom|dad|mother|father|grandparents?|grandmother|grandfather|senior|seniors|elderly|buzurg|maa|papa|"
-        r"friends|wife|husband|partner|girlfriend|boyfriend|we|us|two of us|three of us|four of us)", t))
+        r"friends|wife|husband|partner|girlfriend|boyfriend|we|us|two of us|three of us|four of us)\b", t))
 
 
 def parse_travellers(t: str) -> Travellers:
@@ -186,6 +186,12 @@ class PreferenceAgent:
             "flight" if re.search(r"\b(?:flight|fly|by air|plane)\b", t) else \
             "bus" if re.search(r"\b(?:by bus|bus)\b", t) else \
             "road" if re.search(r"\b(?:road trip|self[- ]drive|by road|by car|cab|taxi)\b", t) else "any"
+        c.explicit = [f for f, given in (
+            ("destination", bool(ents or u.states or c.region)), ("origin", bool(c.origin)), ("duration", duration is not None),
+            ("start_date", c.start_date is not None), ("budget", c.budget_inr is not None), ("travellers", travellers_stated(t)),
+            ("interests", bool(c.interests)), ("diet", c.diet != "any"),
+            ("pace", bool(re.search(r"\b(?:relaxed|slow|easy|leisurely|aaram|unhurried|packed|hectic|tight schedule|jam-packed|max(?:imum)? sightseeing)\b", t))),
+            ("transport", c.transport_pref != "any"), ("mobility", c.mobility != "normal")) if given]
         return c
 
     async def run(self, masked_text: str) -> Constraints:

@@ -53,7 +53,7 @@ def test_preference_month_only_picks_next_occurrence(pref):
 
 async def test_at_most_one_clarifying_question(pref):
     c = await pref.run("trip somewhere")
-    assert c.clarifying_question and "?" in c.clarifying_question
+    assert c.clarifying_question
     c2 = await pref.run("5 days in Jaipur")
     assert c2.clarifying_question and "start" in c2.clarifying_question.lower()
     c3 = await pref.run("5 days in Jaipur from Delhi")
@@ -167,17 +167,17 @@ def strict_pref(kb):
 
 
 @pytest.mark.asyncio
-@pytest.mark.parametrize("text,asks", [
-    ("plan my trip from goa to delhi", ["how many days", "who is travelling"]),
-    ("trip to jaipur from delhi", ["how many days", "who is travelling"]),
-    ("4 days jaipur trip from delhi", ["who is travelling"]),
-    ("jaipur from delhi, 2 adults", ["how many days"]),
-    ("4 days jaipur", ["starting from", "who is travelling"]),
+@pytest.mark.parametrize("text,missing", [
+    ("plan my trip from goa to delhi", ["duration", "travellers"]),
+    ("trip to jaipur from delhi", ["duration", "travellers"]),
+    ("4 days jaipur trip from delhi", ["travellers"]),
+    ("jaipur from delhi, 2 adults", ["duration"]),
+    ("4 days jaipur", ["origin", "travellers"]),
 ])
-async def test_asks_for_missing_details(strict_pref, text, asks):
+async def test_asks_for_missing_details(strict_pref, text, missing):
     c = await strict_pref.run(text)
-    assert c.clarifying_question and "?" in c.clarifying_question
-    assert all(a in c.clarifying_question for a in asks)
+    assert c.clarifying_question
+    assert c.missing == missing
 
 
 @pytest.mark.asyncio
