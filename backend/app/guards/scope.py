@@ -34,10 +34,10 @@ _DEV_FOREIGN = {"दुबई": "dubai", "पेरिस": "paris", "नेप�
                 "मालदीव": "maldives", "लंदन": "london", "बाली": "bali"}
 
 REFUSAL = ("BharatVoyage plans trips inside India only, so I can't plan {place}. "
-           "I can plan a similar experience in India, for example Rajasthan, Gujarat, Himachal/Ladakh or Sikkim and the Northeast. Shall I?")
-CLARIFY_UNCOVERED = ("{place} is in India, but my curated data currently covers Gujarat, Rajasthan, Himachal/Ladakh and Northeast/Sikkim. "
-                     "Would you like a trip in one of those regions?")
-CLARIFY_NONE = "Which part of India would you like to visit (for example Rajasthan, Gujarat, Ladakh, Himachal or Sikkim)?"
+           "I can plan a similar experience in India, for example Rajasthan, Goa, Kerala, Himachal/Ladakh or the Northeast. Shall I?")
+CLARIFY_UNCOVERED = ("{place} is in India, but I don't have curated details for it yet. "
+                     "Would you like a nearby popular destination, or tell me another city or state?")
+CLARIFY_NONE = "Which part of India would you like to visit (for example Rajasthan, Goa, Kerala, Ladakh, Himachal or Sikkim)?"
 
 
 @dataclass
@@ -47,6 +47,9 @@ class ScopeVerdict:
     status: str  # in_scope | refuse | clarify
     message: str = ""
     place: str | None = None
+
+
+_ORIGIN_CLAUSE = re.compile(r"\bfrom\s+(?:the\s+)?[a-z]+(?:\s+(?!(?:to|for|in|on|starting)\b)[a-z]+)?|\b[a-z]+\s+se\b")
 
 
 def _contains(text: str, term: str) -> bool:
@@ -61,7 +64,9 @@ class ScopeGuard:
         for d in destinations:
             self._covered += [d.name.lower(), d.id.replace("_", " "), d.state.lower(), *d.aliases]
         self._covered += ["gujarat", "rajasthan", "ladakh", "himachal pradesh", "himachal", "sikkim", "northeast", "north east",
-                          "meghalaya", "assam", "arunachal pradesh", "west bengal", "rann of kutch", "spiti", "kutch"]
+                          "meghalaya", "assam", "arunachal pradesh", "west bengal", "rann of kutch", "spiti", "kutch",
+                          "goa", "kerala", "karnataka", "tamil nadu", "maharashtra", "uttar pradesh", "uttarakhand", "madhya pradesh", "odisha",
+                          "punjab", "jammu and kashmir", "kashmir", "andaman", "telangana", "andhra pradesh", "bihar", "jharkhand", "chhattisgarh"]
 
     def check(self, text: str, origin: str | None = None) -> ScopeVerdict:
         """Refuse foreign destinations/legs, clarify uncovered or missing ones."""
@@ -74,9 +79,10 @@ class ScopeGuard:
         for f in FOREIGN:
             if _contains(t, f):
                 return ScopeVerdict("refuse", REFUSAL.format(place=f.title()), f)
-        if any(_contains(t, c) for c in self._covered):
+        dest_t = _ORIGIN_CLAUSE.sub(" ", t)  # "from Delhi" / "Delhi se" name the origin, not the destination
+        if any(_contains(dest_t, c) for c in self._covered):
             return ScopeVerdict("in_scope")
         for p in [*STATES_UTS, *MAJOR_PLACES]:
-            if _contains(t, p):
+            if _contains(dest_t, p):
                 return ScopeVerdict("clarify", CLARIFY_UNCOVERED.format(place=p.title()), p)
         return ScopeVerdict("clarify", CLARIFY_NONE)

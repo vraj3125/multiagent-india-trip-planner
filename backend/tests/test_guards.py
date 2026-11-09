@@ -68,7 +68,8 @@ def test_scope_refuses_foreign(scope, t):
 def test_scope_in_scope_and_clarify(scope):
     assert scope.check("5 days in Jaipur").status == "in_scope"
     assert scope.check("trip to Rajasthan").status == "in_scope"
-    assert scope.check("trip to Goa").status == "clarify"
+    assert scope.check("trip to Goa").status == "in_scope"
+    assert scope.check("trip to Lakshadweep").status == "clarify"
     assert scope.check("plan something nice").status == "clarify"
 
 

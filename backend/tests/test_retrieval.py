@@ -15,9 +15,10 @@ def kb() -> KnowledgeBase:
     return KnowledgeBase()
 
 
-def test_seed_covers_four_regions(kb):
-    assert 35 <= len(kb.destinations) <= 40
-    assert {d.region for d in kb.destinations} == {"gujarat", "rajasthan", "himachal_ladakh", "northeast_sikkim"}
+def test_seed_covers_all_india_regions(kb):
+    assert len(kb.destinations) >= 100
+    assert {"gujarat", "rajasthan", "himachal_ladakh", "northeast_sikkim", "goa", "kerala", "karnataka", "tamil_nadu", "maharashtra",
+            "uttar_pradesh", "uttarakhand", "madhya_pradesh", "odisha", "jammu_kashmir", "andaman"} <= {d.region for d in kb.destinations}
 
 
 def test_seed_never_invents_hours_or_fees(kb):

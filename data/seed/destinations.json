@@ -3051,5 +3051,5995 @@
   "needs_verification": true,
   "source_url": "https://en.wikivoyage.org/wiki/Ziro_Valley",
   "source_tier": "community"
+ },
+ {
+  "id": "north_goa",
+  "name": "North Goa (Calangute, Baga, Anjuna)",
+  "state": "Goa",
+  "region": "goa",
+  "lat": 15.55,
+  "lon": 73.76,
+  "altitude_m": 10,
+  "hill_roads": false,
+  "categories": [
+   "beach",
+   "food",
+   "nightlife",
+   "heritage"
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Beaches, shacks, flea markets and Portuguese forts.",
+  "aliases": [
+   "goa",
+   "calangute",
+   "baga",
+   "anjuna",
+   "panaji",
+   "panjim"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "north_goa-a1",
+    "destination_id": "north_goa",
+    "name": "Fort Aguada",
+    "lat": 15.49,
+    "lon": 73.77,
+    "category": "heritage",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history",
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "north_goa-a2",
+    "destination_id": "north_goa",
+    "name": "Baga and Calangute Beach",
+    "lat": 15.56,
+    "lon": 73.75,
+    "category": "beach",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "family",
+     "food"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "north_goa-a3",
+    "destination_id": "north_goa",
+    "name": "Anjuna Flea Market and Vagator",
+    "lat": 15.59,
+    "lon": 73.74,
+    "category": "city",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "shopping",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/North_Goa",
+  "source_tier": "community"
+ },
+ {
+  "id": "south_goa",
+  "name": "South Goa (Palolem, Colva, Old Goa)",
+  "state": "Goa",
+  "region": "goa",
+  "lat": 15.01,
+  "lon": 74.02,
+  "altitude_m": 10,
+  "hill_roads": false,
+  "categories": [
+   "beach",
+   "heritage",
+   "nature"
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Quiet beaches and the UNESCO churches of Old Goa.",
+  "aliases": [
+   "palolem",
+   "colva",
+   "old goa",
+   "margao"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "south_goa-a1",
+    "destination_id": "south_goa",
+    "name": "Basilica of Bom Jesus, Old Goa",
+    "lat": 15.5,
+    "lon": 73.91,
+    "category": "heritage",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "south_goa-a2",
+    "destination_id": "south_goa",
+    "name": "Palolem Beach",
+    "lat": 15.01,
+    "lon": 74.02,
+    "category": "beach",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "south_goa-a3",
+    "destination_id": "south_goa",
+    "name": "Dudhsagar Falls",
+    "lat": 15.31,
+    "lon": 74.31,
+    "category": "nature",
+    "duration_min": 240,
+    "effort": "moderate",
+    "tags": [
+     "nature",
+     "adventure"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/South_Goa",
+  "source_tier": "community"
+ },
+ {
+  "id": "kochi",
+  "name": "Kochi (Fort Kochi)",
+  "state": "Kerala",
+  "region": "kerala",
+  "lat": 9.96,
+  "lon": 76.24,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "culture",
+   "food"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Chinese fishing nets, spice markets and colonial lanes.",
+  "aliases": [
+   "cochin",
+   "ernakulam",
+   "fort kochi"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "kochi-a1",
+    "destination_id": "kochi",
+    "name": "Chinese Fishing Nets",
+    "lat": 9.97,
+    "lon": 76.24,
+    "category": "heritage",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "photography",
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kochi-a2",
+    "destination_id": "kochi",
+    "name": "Mattancherry Palace and Jew Town",
+    "lat": 9.96,
+    "lon": 76.26,
+    "category": "heritage",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "history",
+     "shopping"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kochi-a3",
+    "destination_id": "kochi",
+    "name": "Kathakali Performance",
+    "lat": 9.97,
+    "lon": 76.25,
+    "category": "culture",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Kochi",
+  "source_tier": "community"
+ },
+ {
+  "id": "munnar",
+  "name": "Munnar",
+  "state": "Kerala",
+  "region": "kerala",
+  "lat": 10.09,
+  "lon": 77.06,
+  "altitude_m": 1530,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "tea"
+  ],
+  "best_months": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Tea estates and misty hills in the Western Ghats.",
+  "aliases": [
+   "munar"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "munnar-a1",
+    "destination_id": "munnar",
+    "name": "Tea Gardens and Tea Museum",
+    "lat": 10.09,
+    "lon": 77.06,
+    "category": "nature",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "tea",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "munnar-a2",
+    "destination_id": "munnar",
+    "name": "Eravikulam National Park",
+    "lat": 10.15,
+    "lon": 77.04,
+    "category": "wildlife",
+    "duration_min": 150,
+    "effort": "moderate",
+    "tags": [
+     "wildlife",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "munnar-a3",
+    "destination_id": "munnar",
+    "name": "Mattupetty Dam",
+    "lat": 10.11,
+    "lon": 77.12,
+    "category": "lake",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "lakes",
+     "boat"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Munnar",
+  "source_tier": "community"
+ },
+ {
+  "id": "alleppey",
+  "name": "Alleppey (Alappuzha Backwaters)",
+  "state": "Kerala",
+  "region": "kerala",
+  "lat": 9.49,
+  "lon": 76.33,
+  "altitude_m": 1,
+  "hill_roads": false,
+  "categories": [
+   "nature",
+   "romantic",
+   "family"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Houseboats through the Kerala backwaters.",
+  "aliases": [
+   "alappuzha",
+   "alleppey",
+   "kerala backwaters",
+   "backwaters"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "alleppey-a1",
+    "destination_id": "alleppey",
+    "name": "Houseboat Cruise on Vembanad Lake",
+    "lat": 9.55,
+    "lon": 76.38,
+    "category": "lake",
+    "duration_min": 300,
+    "effort": "low",
+    "tags": [
+     "boat",
+     "romantic"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "alleppey-a2",
+    "destination_id": "alleppey",
+    "name": "Alappuzha Beach",
+    "lat": 9.49,
+    "lon": 76.32,
+    "category": "beach",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "alleppey-a3",
+    "destination_id": "alleppey",
+    "name": "Kuttanad Village Canoe Ride",
+    "lat": 9.43,
+    "lon": 76.4,
+    "category": "village",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "boat",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Alleppey",
+  "source_tier": "community"
+ },
+ {
+  "id": "thekkady",
+  "name": "Thekkady (Periyar)",
+  "state": "Kerala",
+  "region": "kerala",
+  "lat": 9.6,
+  "lon": 77.17,
+  "altitude_m": 900,
+  "hill_roads": true,
+  "categories": [
+   "wildlife",
+   "nature",
+   "adventure"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Periyar Tiger Reserve, spice plantations and bamboo rafting.",
+  "aliases": [
+   "periyar",
+   "kumily"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "thekkady-a1",
+    "destination_id": "thekkady",
+    "name": "Periyar Lake Boat Ride",
+    "lat": 9.46,
+    "lon": 77.16,
+    "category": "wildlife",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "wildlife",
+     "boat"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "thekkady-a2",
+    "destination_id": "thekkady",
+    "name": "Spice Plantation Walk",
+    "lat": 9.6,
+    "lon": 77.17,
+    "category": "nature",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "food"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "thekkady-a3",
+    "destination_id": "thekkady",
+    "name": "Kalaripayattu Show",
+    "lat": 9.6,
+    "lon": 77.16,
+    "category": "culture",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Thekkady",
+  "source_tier": "community"
+ },
+ {
+  "id": "varkala",
+  "name": "Varkala and Trivandrum",
+  "state": "Kerala",
+  "region": "kerala",
+  "lat": 8.73,
+  "lon": 76.72,
+  "altitude_m": 20,
+  "hill_roads": false,
+  "categories": [
+   "beach",
+   "spiritual",
+   "heritage"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Cliff beach plus the Padmanabhaswamy Temple city.",
+  "aliases": [
+   "trivandrum",
+   "thiruvananthapuram",
+   "kovalam"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "varkala-a1",
+    "destination_id": "varkala",
+    "name": "Varkala Cliff and Papanasam Beach",
+    "lat": 8.73,
+    "lon": 76.7,
+    "category": "beach",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "viewpoint",
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "varkala-a2",
+    "destination_id": "varkala",
+    "name": "Padmanabhaswamy Temple",
+    "lat": 8.48,
+    "lon": 76.94,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "varkala-a3",
+    "destination_id": "varkala",
+    "name": "Kovalam Beach",
+    "lat": 8.4,
+    "lon": 76.98,
+    "category": "beach",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Varkala_and_Trivandrum",
+  "source_tier": "community"
+ },
+ {
+  "id": "wayanad",
+  "name": "Wayanad",
+  "state": "Kerala",
+  "region": "kerala",
+  "lat": 11.69,
+  "lon": 76.08,
+  "altitude_m": 900,
+  "hill_roads": true,
+  "categories": [
+   "nature",
+   "wildlife",
+   "adventure"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Waterfalls, caves and forest stays in the Western Ghats.",
+  "aliases": [
+   "kalpetta",
+   "sulthan bathery"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "wayanad-a1",
+    "destination_id": "wayanad",
+    "name": "Edakkal Caves",
+    "lat": 11.63,
+    "lon": 76.23,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "history",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "wayanad-a2",
+    "destination_id": "wayanad",
+    "name": "Soochipara Falls",
+    "lat": 11.47,
+    "lon": 76.2,
+    "category": "nature",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "wayanad-a3",
+    "destination_id": "wayanad",
+    "name": "Banasura Sagar Dam",
+    "lat": 11.67,
+    "lon": 75.96,
+    "category": "lake",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "lakes",
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Wayanad",
+  "source_tier": "community"
+ },
+ {
+  "id": "bengaluru_city",
+  "name": "Bengaluru",
+  "state": "Karnataka",
+  "region": "karnataka",
+  "lat": 12.97,
+  "lon": 77.59,
+  "altitude_m": 900,
+  "hill_roads": false,
+  "categories": [
+   "city",
+   "food",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Gardens, palaces, craft beer and cafes.",
+  "aliases": [
+   "bengaluru",
+   "bangalore"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "bengaluru_city-a1",
+    "destination_id": "bengaluru_city",
+    "name": "Lalbagh Botanical Garden",
+    "lat": 12.95,
+    "lon": 77.58,
+    "category": "park",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "bengaluru_city-a2",
+    "destination_id": "bengaluru_city",
+    "name": "Bangalore Palace",
+    "lat": 12.99,
+    "lon": 77.59,
+    "category": "heritage",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "bengaluru_city-a3",
+    "destination_id": "bengaluru_city",
+    "name": "Vidhana Soudha and Cubbon Park",
+    "lat": 12.98,
+    "lon": 77.59,
+    "category": "park",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "architecture",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Bengaluru",
+  "source_tier": "community"
+ },
+ {
+  "id": "mysuru",
+  "name": "Mysuru (Mysore)",
+  "state": "Karnataka",
+  "region": "karnataka",
+  "lat": 12.3,
+  "lon": 76.64,
+  "altitude_m": 770,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "culture",
+   "craft"
+  ],
+  "best_months": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "The Mysore Palace city, silk and sandalwood.",
+  "aliases": [
+   "mysore"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "mysuru-a1",
+    "destination_id": "mysuru",
+    "name": "Mysore Palace",
+    "lat": 12.31,
+    "lon": 76.65,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mysuru-a2",
+    "destination_id": "mysuru",
+    "name": "Chamundi Hill",
+    "lat": 12.27,
+    "lon": 76.67,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "moderate",
+    "tags": [
+     "spiritual",
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mysuru-a3",
+    "destination_id": "mysuru",
+    "name": "Brindavan Gardens",
+    "lat": 12.42,
+    "lon": 76.57,
+    "category": "park",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "family",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Mysuru",
+  "source_tier": "community"
+ },
+ {
+  "id": "hampi",
+  "name": "Hampi",
+  "state": "Karnataka",
+  "region": "karnataka",
+  "lat": 15.34,
+  "lon": 76.46,
+  "altitude_m": 480,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "culture",
+   "adventure"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "UNESCO ruins of the Vijayanagara empire among boulders.",
+  "aliases": [
+   "vijayanagara",
+   "hospet"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "hampi-a1",
+    "destination_id": "hampi",
+    "name": "Virupaksha Temple",
+    "lat": 15.34,
+    "lon": 76.46,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "hampi-a2",
+    "destination_id": "hampi",
+    "name": "Vittala Temple and Stone Chariot",
+    "lat": 15.34,
+    "lon": 76.48,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "history",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "hampi-a3",
+    "destination_id": "hampi",
+    "name": "Matanga Hill Sunrise",
+    "lat": 15.34,
+    "lon": 76.47,
+    "category": "viewpoint",
+    "duration_min": 90,
+    "effort": "moderate",
+    "tags": [
+     "viewpoint",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Hampi",
+  "source_tier": "community"
+ },
+ {
+  "id": "coorg",
+  "name": "Coorg (Madikeri)",
+  "state": "Karnataka",
+  "region": "karnataka",
+  "lat": 12.42,
+  "lon": 75.74,
+  "altitude_m": 1150,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "tea"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Coffee estates, waterfalls and misty hills.",
+  "aliases": [
+   "kodagu",
+   "madikeri"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "coorg-a1",
+    "destination_id": "coorg",
+    "name": "Abbey Falls",
+    "lat": 12.45,
+    "lon": 75.72,
+    "category": "nature",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "coorg-a2",
+    "destination_id": "coorg",
+    "name": "Raja's Seat",
+    "lat": 12.42,
+    "lon": 75.74,
+    "category": "viewpoint",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "viewpoint",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "coorg-a3",
+    "destination_id": "coorg",
+    "name": "Coffee Plantation Walk",
+    "lat": 12.4,
+    "lon": 75.75,
+    "category": "nature",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "food"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Coorg",
+  "source_tier": "community"
+ },
+ {
+  "id": "gokarna",
+  "name": "Gokarna",
+  "state": "Karnataka",
+  "region": "karnataka",
+  "lat": 14.55,
+  "lon": 74.32,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "beach",
+   "spiritual",
+   "adventure"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Temple town with quiet beaches and coastal trails.",
+  "aliases": [
+   "om beach"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "gokarna-a1",
+    "destination_id": "gokarna",
+    "name": "Om Beach",
+    "lat": 14.52,
+    "lon": 74.32,
+    "category": "beach",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "gokarna-a2",
+    "destination_id": "gokarna",
+    "name": "Mahabaleshwar Temple Gokarna",
+    "lat": 14.55,
+    "lon": 74.32,
+    "category": "spiritual",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "gokarna-a3",
+    "destination_id": "gokarna",
+    "name": "Kudle to Paradise Beach Trail",
+    "lat": 14.53,
+    "lon": 74.32,
+    "category": "trek",
+    "duration_min": 180,
+    "effort": "moderate",
+    "tags": [
+     "trekking",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Gokarna",
+  "source_tier": "community"
+ },
+ {
+  "id": "chennai_city",
+  "name": "Chennai",
+  "state": "Tamil Nadu",
+  "region": "tamil_nadu",
+  "lat": 13.08,
+  "lon": 80.27,
+  "altitude_m": 10,
+  "hill_roads": false,
+  "categories": [
+   "city",
+   "culture",
+   "food"
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Marina Beach, temples and filter coffee.",
+  "aliases": [
+   "chennai",
+   "madras"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "chennai_city-a1",
+    "destination_id": "chennai_city",
+    "name": "Marina Beach",
+    "lat": 13.05,
+    "lon": 80.28,
+    "category": "beach",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "family",
+     "food"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "chennai_city-a2",
+    "destination_id": "chennai_city",
+    "name": "Kapaleeshwarar Temple",
+    "lat": 13.03,
+    "lon": 80.27,
+    "category": "spiritual",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "chennai_city-a3",
+    "destination_id": "chennai_city",
+    "name": "Fort St George Museum",
+    "lat": 13.08,
+    "lon": 80.29,
+    "category": "museum",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Chennai",
+  "source_tier": "community"
+ },
+ {
+  "id": "mahabalipuram",
+  "name": "Mahabalipuram",
+  "state": "Tamil Nadu",
+  "region": "tamil_nadu",
+  "lat": 12.62,
+  "lon": 80.19,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "beach",
+   "spiritual"
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Pallava shore temples and rock carvings by the sea.",
+  "aliases": [
+   "mamallapuram"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "mahabalipuram-a1",
+    "destination_id": "mahabalipuram",
+    "name": "Shore Temple",
+    "lat": 12.62,
+    "lon": 80.2,
+    "category": "heritage",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mahabalipuram-a2",
+    "destination_id": "mahabalipuram",
+    "name": "Pancha Rathas",
+    "lat": 12.61,
+    "lon": 80.2,
+    "category": "heritage",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "history",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mahabalipuram-a3",
+    "destination_id": "mahabalipuram",
+    "name": "Krishna's Butter Ball",
+    "lat": 12.62,
+    "lon": 80.19,
+    "category": "heritage",
+    "duration_min": 30,
+    "effort": "low",
+    "tags": [
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Mahabalipuram",
+  "source_tier": "community"
+ },
+ {
+  "id": "madurai",
+  "name": "Madurai",
+  "state": "Tamil Nadu",
+  "region": "tamil_nadu",
+  "lat": 9.92,
+  "lon": 78.12,
+  "altitude_m": 100,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "heritage",
+   "food"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Meenakshi Amman Temple and the street food of the temple city.",
+  "aliases": [
+   "meenakshi"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "madurai-a1",
+    "destination_id": "madurai",
+    "name": "Meenakshi Amman Temple",
+    "lat": 9.92,
+    "lon": 78.12,
+    "category": "spiritual",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "madurai-a2",
+    "destination_id": "madurai",
+    "name": "Thirumalai Nayakkar Palace",
+    "lat": 9.91,
+    "lon": 78.12,
+    "category": "heritage",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "madurai-a3",
+    "destination_id": "madurai",
+    "name": "Gandhi Memorial Museum",
+    "lat": 9.94,
+    "lon": 78.14,
+    "category": "museum",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Madurai",
+  "source_tier": "community"
+ },
+ {
+  "id": "thanjavur",
+  "name": "Thanjavur (Tanjore)",
+  "state": "Tamil Nadu",
+  "region": "tamil_nadu",
+  "lat": 10.79,
+  "lon": 79.14,
+  "altitude_m": 60,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "spiritual",
+   "culture"
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Chola temples, Brihadisvara and Tanjore paintings.",
+  "aliases": [
+   "tanjore"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "thanjavur-a1",
+    "destination_id": "thanjavur",
+    "name": "Brihadisvara Temple",
+    "lat": 10.78,
+    "lon": 79.13,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "thanjavur-a2",
+    "destination_id": "thanjavur",
+    "name": "Thanjavur Maratha Palace",
+    "lat": 10.79,
+    "lon": 79.14,
+    "category": "heritage",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Thanjavur",
+  "source_tier": "community"
+ },
+ {
+  "id": "rameswaram",
+  "name": "Rameswaram and Dhanushkodi",
+  "state": "Tamil Nadu",
+  "region": "tamil_nadu",
+  "lat": 9.29,
+  "lon": 79.31,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "nature"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Pilgrim island, Pamban bridge and the Dhanushkodi shore.",
+  "aliases": [
+   "dhanushkodi"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "rameswaram-a1",
+    "destination_id": "rameswaram",
+    "name": "Ramanathaswamy Temple",
+    "lat": 9.29,
+    "lon": 79.32,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "rameswaram-a2",
+    "destination_id": "rameswaram",
+    "name": "Pamban Bridge",
+    "lat": 9.28,
+    "lon": 79.2,
+    "category": "viewpoint",
+    "duration_min": 45,
+    "effort": "low",
+    "tags": [
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "rameswaram-a3",
+    "destination_id": "rameswaram",
+    "name": "Dhanushkodi Ghost Town",
+    "lat": 9.18,
+    "lon": 79.42,
+    "category": "heritage",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "history",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Rameswaram_and_Dhanushkodi",
+  "source_tier": "community"
+ },
+ {
+  "id": "kanyakumari",
+  "name": "Kanyakumari",
+  "state": "Tamil Nadu",
+  "region": "tamil_nadu",
+  "lat": 8.08,
+  "lon": 77.54,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "nature",
+   "family"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Southern tip of India where three seas meet.",
+  "aliases": [
+   "cape comorin"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "kanyakumari-a1",
+    "destination_id": "kanyakumari",
+    "name": "Vivekananda Rock Memorial",
+    "lat": 8.08,
+    "lon": 77.56,
+    "category": "spiritual",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "boat"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kanyakumari-a2",
+    "destination_id": "kanyakumari",
+    "name": "Thiruvalluvar Statue",
+    "lat": 8.08,
+    "lon": 77.55,
+    "category": "heritage",
+    "duration_min": 45,
+    "effort": "low",
+    "tags": [
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kanyakumari-a3",
+    "destination_id": "kanyakumari",
+    "name": "Sunrise Point",
+    "lat": 8.08,
+    "lon": 77.54,
+    "category": "viewpoint",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "viewpoint",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Kanyakumari",
+  "source_tier": "community"
+ },
+ {
+  "id": "ooty",
+  "name": "Ooty (Udhagamandalam)",
+  "state": "Tamil Nadu",
+  "region": "tamil_nadu",
+  "lat": 11.41,
+  "lon": 76.69,
+  "altitude_m": 2240,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "tea"
+  ],
+  "best_months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Nilgiri hill station with a toy train and tea gardens.",
+  "aliases": [
+   "udhagamandalam",
+   "nilgiris",
+   "coonoor"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "ooty-a1",
+    "destination_id": "ooty",
+    "name": "Nilgiri Mountain Railway",
+    "lat": 11.34,
+    "lon": 76.8,
+    "category": "heritage",
+    "duration_min": 180,
+    "effort": "low",
+    "tags": [
+     "family",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "ooty-a2",
+    "destination_id": "ooty",
+    "name": "Botanical Gardens Ooty",
+    "lat": 11.42,
+    "lon": 76.71,
+    "category": "park",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "ooty-a3",
+    "destination_id": "ooty",
+    "name": "Doddabetta Peak",
+    "lat": 11.4,
+    "lon": 76.74,
+    "category": "viewpoint",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Ooty",
+  "source_tier": "community"
+ },
+ {
+  "id": "kodaikanal",
+  "name": "Kodaikanal",
+  "state": "Tamil Nadu",
+  "region": "tamil_nadu",
+  "lat": 10.24,
+  "lon": 77.49,
+  "altitude_m": 2130,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "lakes"
+  ],
+  "best_months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Princess of hill stations with a star-shaped lake.",
+  "aliases": [
+   "kodai"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "kodaikanal-a1",
+    "destination_id": "kodaikanal",
+    "name": "Kodaikanal Lake",
+    "lat": 10.23,
+    "lon": 77.49,
+    "category": "lake",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "lakes",
+     "boat"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kodaikanal-a2",
+    "destination_id": "kodaikanal",
+    "name": "Coaker's Walk",
+    "lat": 10.23,
+    "lon": 77.48,
+    "category": "viewpoint",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kodaikanal-a3",
+    "destination_id": "kodaikanal",
+    "name": "Pillar Rocks",
+    "lat": 10.21,
+    "lon": 77.47,
+    "category": "viewpoint",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "viewpoint",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Kodaikanal",
+  "source_tier": "community"
+ },
+ {
+  "id": "pondicherry",
+  "name": "Puducherry (Pondicherry)",
+  "state": "Puducherry",
+  "region": "puducherry",
+  "lat": 11.93,
+  "lon": 79.83,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "beach",
+   "heritage",
+   "food"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "French Quarter lanes, cafes and Auroville.",
+  "aliases": [
+   "puducherry",
+   "pondy",
+   "auroville"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "pondicherry-a1",
+    "destination_id": "pondicherry",
+    "name": "French Quarter Walk",
+    "lat": 11.93,
+    "lon": 79.83,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "pondicherry-a2",
+    "destination_id": "pondicherry",
+    "name": "Auroville and Matrimandir",
+    "lat": 12.01,
+    "lon": 79.81,
+    "category": "spiritual",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "pondicherry-a3",
+    "destination_id": "pondicherry",
+    "name": "Promenade Beach",
+    "lat": 11.93,
+    "lon": 79.84,
+    "category": "beach",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Puducherry",
+  "source_tier": "community"
+ },
+ {
+  "id": "mumbai_city",
+  "name": "Mumbai",
+  "state": "Maharashtra",
+  "region": "maharashtra",
+  "lat": 18.92,
+  "lon": 72.83,
+  "altitude_m": 10,
+  "hill_roads": false,
+  "categories": [
+   "city",
+   "food",
+   "heritage"
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "premium",
+  "tagline": "Gateway of India, Marine Drive and street food.",
+  "aliases": [
+   "mumbai",
+   "bombay"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "mumbai_city-a1",
+    "destination_id": "mumbai_city",
+    "name": "Gateway of India",
+    "lat": 18.92,
+    "lon": 72.83,
+    "category": "heritage",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "history",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mumbai_city-a2",
+    "destination_id": "mumbai_city",
+    "name": "Marine Drive and Chowpatty",
+    "lat": 18.94,
+    "lon": 72.82,
+    "category": "city",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "food",
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mumbai_city-a3",
+    "destination_id": "mumbai_city",
+    "name": "Elephanta Caves",
+    "lat": 18.96,
+    "lon": 72.93,
+    "category": "heritage",
+    "duration_min": 240,
+    "effort": "moderate",
+    "tags": [
+     "history",
+     "boat"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Mumbai",
+  "source_tier": "community"
+ },
+ {
+  "id": "ajanta_ellora",
+  "name": "Aurangabad (Ajanta and Ellora)",
+  "state": "Maharashtra",
+  "region": "maharashtra",
+  "lat": 19.88,
+  "lon": 75.32,
+  "altitude_m": 580,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "culture",
+   "spiritual"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "UNESCO rock-cut caves and the Kailasa temple.",
+  "aliases": [
+   "aurangabad",
+   "ajanta",
+   "ellora"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "ajanta_ellora-a1",
+    "destination_id": "ajanta_ellora",
+    "name": "Ellora Caves and Kailasa Temple",
+    "lat": 20.03,
+    "lon": 75.18,
+    "category": "heritage",
+    "duration_min": 210,
+    "effort": "moderate",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "ajanta_ellora-a2",
+    "destination_id": "ajanta_ellora",
+    "name": "Ajanta Caves",
+    "lat": 20.55,
+    "lon": 75.7,
+    "category": "heritage",
+    "duration_min": 240,
+    "effort": "moderate",
+    "tags": [
+     "history",
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "ajanta_ellora-a3",
+    "destination_id": "ajanta_ellora",
+    "name": "Bibi Ka Maqbara",
+    "lat": 19.9,
+    "lon": 75.32,
+    "category": "heritage",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Aurangabad",
+  "source_tier": "community"
+ },
+ {
+  "id": "lonavala",
+  "name": "Lonavala and Khandala",
+  "state": "Maharashtra",
+  "region": "maharashtra",
+  "lat": 18.75,
+  "lon": 73.41,
+  "altitude_m": 625,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "family"
+  ],
+  "best_months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Monsoon hill getaway between Mumbai and Pune.",
+  "aliases": [
+   "khandala"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "lonavala-a1",
+    "destination_id": "lonavala",
+    "name": "Bhushi Dam and Waterfalls",
+    "lat": 18.73,
+    "lon": 73.4,
+    "category": "nature",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "lonavala-a2",
+    "destination_id": "lonavala",
+    "name": "Karla and Bhaja Caves",
+    "lat": 18.78,
+    "lon": 73.47,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "lonavala-a3",
+    "destination_id": "lonavala",
+    "name": "Lohagad Fort",
+    "lat": 18.71,
+    "lon": 73.48,
+    "category": "heritage",
+    "duration_min": 150,
+    "effort": "moderate",
+    "tags": [
+     "history",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Lonavala_and_Khandala",
+  "source_tier": "community"
+ },
+ {
+  "id": "mahabaleshwar",
+  "name": "Mahabaleshwar and Panchgani",
+  "state": "Maharashtra",
+  "region": "maharashtra",
+  "lat": 17.92,
+  "lon": 73.66,
+  "altitude_m": 1350,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "family"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Strawberry farms and valley viewpoints.",
+  "aliases": [
+   "panchgani"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "mahabaleshwar-a1",
+    "destination_id": "mahabaleshwar",
+    "name": "Arthur's Seat",
+    "lat": 17.93,
+    "lon": 73.6,
+    "category": "viewpoint",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mahabaleshwar-a2",
+    "destination_id": "mahabaleshwar",
+    "name": "Venna Lake",
+    "lat": 17.93,
+    "lon": 73.66,
+    "category": "lake",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "lakes",
+     "boat"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mahabaleshwar-a3",
+    "destination_id": "mahabaleshwar",
+    "name": "Pratapgad Fort",
+    "lat": 17.94,
+    "lon": 73.58,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Mahabaleshwar_and_Panchgani",
+  "source_tier": "community"
+ },
+ {
+  "id": "pune_city",
+  "name": "Pune",
+  "state": "Maharashtra",
+  "region": "maharashtra",
+  "lat": 18.52,
+  "lon": 73.86,
+  "altitude_m": 560,
+  "hill_roads": false,
+  "categories": [
+   "city",
+   "heritage",
+   "food"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Peshwa-era Shaniwar Wada, cafes and nearby forts.",
+  "aliases": [
+   "pune"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "pune_city-a1",
+    "destination_id": "pune_city",
+    "name": "Shaniwar Wada",
+    "lat": 18.52,
+    "lon": 73.86,
+    "category": "heritage",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "pune_city-a2",
+    "destination_id": "pune_city",
+    "name": "Aga Khan Palace",
+    "lat": 18.55,
+    "lon": 73.9,
+    "category": "museum",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "pune_city-a3",
+    "destination_id": "pune_city",
+    "name": "Sinhagad Fort",
+    "lat": 18.37,
+    "lon": 73.76,
+    "category": "heritage",
+    "duration_min": 150,
+    "effort": "moderate",
+    "tags": [
+     "history",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Pune",
+  "source_tier": "community"
+ },
+ {
+  "id": "nashik",
+  "name": "Nashik and Shirdi",
+  "state": "Maharashtra",
+  "region": "maharashtra",
+  "lat": 20.0,
+  "lon": 73.79,
+  "altitude_m": 600,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Godavari ghats, Trimbakeshwar and the Sai Baba temple.",
+  "aliases": [
+   "shirdi",
+   "trimbakeshwar"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "nashik-a1",
+    "destination_id": "nashik",
+    "name": "Trimbakeshwar Temple",
+    "lat": 19.93,
+    "lon": 73.53,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "nashik-a2",
+    "destination_id": "nashik",
+    "name": "Ramkund Ghat",
+    "lat": 20.01,
+    "lon": 73.79,
+    "category": "spiritual",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "nashik-a3",
+    "destination_id": "nashik",
+    "name": "Sai Baba Temple Shirdi",
+    "lat": 19.77,
+    "lon": 74.48,
+    "category": "spiritual",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Nashik_and_Shirdi",
+  "source_tier": "community"
+ },
+ {
+  "id": "agra",
+  "name": "Agra",
+  "state": "Uttar Pradesh",
+  "region": "uttar_pradesh",
+  "lat": 27.18,
+  "lon": 78.01,
+  "altitude_m": 170,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "food",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "The Taj Mahal, Agra Fort and Mughal-era marble.",
+  "aliases": [
+   "taj mahal",
+   "fatehpur sikri"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "agra-a1",
+    "destination_id": "agra",
+    "name": "Taj Mahal",
+    "lat": 27.17,
+    "lon": 78.04,
+    "category": "heritage",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "agra-a2",
+    "destination_id": "agra",
+    "name": "Agra Fort",
+    "lat": 27.18,
+    "lon": 78.02,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "agra-a3",
+    "destination_id": "agra",
+    "name": "Fatehpur Sikri",
+    "lat": 27.09,
+    "lon": 77.66,
+    "category": "heritage",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Agra",
+  "source_tier": "community"
+ },
+ {
+  "id": "varanasi",
+  "name": "Varanasi",
+  "state": "Uttar Pradesh",
+  "region": "uttar_pradesh",
+  "lat": 25.32,
+  "lon": 83.01,
+  "altitude_m": 80,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "culture",
+   "food"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Ganga ghats, evening aarti and the oldest living city.",
+  "aliases": [
+   "banaras",
+   "benares",
+   "kashi"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "varanasi-a1",
+    "destination_id": "varanasi",
+    "name": "Dashashwamedh Ghat Ganga Aarti",
+    "lat": 25.31,
+    "lon": 83.01,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "varanasi-a2",
+    "destination_id": "varanasi",
+    "name": "Kashi Vishwanath Temple",
+    "lat": 25.31,
+    "lon": 83.01,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "varanasi-a3",
+    "destination_id": "varanasi",
+    "name": "Sarnath",
+    "lat": 25.38,
+    "lon": 83.02,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Varanasi",
+  "source_tier": "community"
+ },
+ {
+  "id": "lucknow_city",
+  "name": "Lucknow",
+  "state": "Uttar Pradesh",
+  "region": "uttar_pradesh",
+  "lat": 26.85,
+  "lon": 80.95,
+  "altitude_m": 120,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "food",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Nawabi architecture and Awadhi kebabs.",
+  "aliases": [
+   "lucknow"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "lucknow_city-a1",
+    "destination_id": "lucknow_city",
+    "name": "Bara Imambara",
+    "lat": 26.87,
+    "lon": 80.91,
+    "category": "heritage",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "lucknow_city-a2",
+    "destination_id": "lucknow_city",
+    "name": "Rumi Darwaza",
+    "lat": 26.87,
+    "lon": 80.91,
+    "category": "heritage",
+    "duration_min": 30,
+    "effort": "low",
+    "tags": [
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "lucknow_city-a3",
+    "destination_id": "lucknow_city",
+    "name": "Chowk Food Walk",
+    "lat": 26.86,
+    "lon": 80.91,
+    "category": "city",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "food"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Lucknow",
+  "source_tier": "community"
+ },
+ {
+  "id": "ayodhya",
+  "name": "Ayodhya",
+  "state": "Uttar Pradesh",
+  "region": "uttar_pradesh",
+  "lat": 26.8,
+  "lon": 82.2,
+  "altitude_m": 93,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Pilgrim city on the Sarayu with the Ram Janmabhoomi temple.",
+  "aliases": [],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "ayodhya-a1",
+    "destination_id": "ayodhya",
+    "name": "Ram Janmabhoomi Temple",
+    "lat": 26.8,
+    "lon": 82.19,
+    "category": "spiritual",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "ayodhya-a2",
+    "destination_id": "ayodhya",
+    "name": "Hanuman Garhi",
+    "lat": 26.8,
+    "lon": 82.2,
+    "category": "spiritual",
+    "duration_min": 60,
+    "effort": "moderate",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "ayodhya-a3",
+    "destination_id": "ayodhya",
+    "name": "Saryu Ghat Aarti",
+    "lat": 26.8,
+    "lon": 82.21,
+    "category": "spiritual",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Ayodhya",
+  "source_tier": "community"
+ },
+ {
+  "id": "mathura_vrindavan",
+  "name": "Mathura and Vrindavan",
+  "state": "Uttar Pradesh",
+  "region": "uttar_pradesh",
+  "lat": 27.58,
+  "lon": 77.7,
+  "altitude_m": 175,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Krishna's birthplace and the temples of Vrindavan.",
+  "aliases": [
+   "mathura",
+   "vrindavan",
+   "braj"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "mathura_vrindavan-a1",
+    "destination_id": "mathura_vrindavan",
+    "name": "Krishna Janmasthan",
+    "lat": 27.5,
+    "lon": 77.67,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mathura_vrindavan-a2",
+    "destination_id": "mathura_vrindavan",
+    "name": "Banke Bihari Temple",
+    "lat": 27.58,
+    "lon": 77.7,
+    "category": "spiritual",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mathura_vrindavan-a3",
+    "destination_id": "mathura_vrindavan",
+    "name": "Prem Mandir",
+    "lat": 27.57,
+    "lon": 77.67,
+    "category": "spiritual",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Mathura_and_Vrindavan",
+  "source_tier": "community"
+ },
+ {
+  "id": "rishikesh",
+  "name": "Rishikesh and Haridwar",
+  "state": "Uttarakhand",
+  "region": "uttarakhand",
+  "lat": 30.09,
+  "lon": 78.27,
+  "altitude_m": 350,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "adventure",
+   "nature"
+  ],
+  "best_months": [
+   2,
+   3,
+   4,
+   9,
+   10,
+   11
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Yoga capital, Ganga aarti and river rafting.",
+  "aliases": [
+   "haridwar",
+   "hardwar",
+   "laxman jhula"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "rishikesh-a1",
+    "destination_id": "rishikesh",
+    "name": "Laxman Jhula and Ram Jhula",
+    "lat": 30.13,
+    "lon": 78.33,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "rishikesh-a2",
+    "destination_id": "rishikesh",
+    "name": "Ganga Aarti Har Ki Pauri",
+    "lat": 29.95,
+    "lon": 78.17,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "rishikesh-a3",
+    "destination_id": "rishikesh",
+    "name": "River Rafting",
+    "lat": 30.05,
+    "lon": 78.3,
+    "category": "adventure",
+    "duration_min": 180,
+    "effort": "high",
+    "tags": [
+     "adventure"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Rishikesh_and_Haridwar",
+  "source_tier": "community"
+ },
+ {
+  "id": "mussoorie",
+  "name": "Mussoorie and Dehradun",
+  "state": "Uttarakhand",
+  "region": "uttarakhand",
+  "lat": 30.46,
+  "lon": 78.07,
+  "altitude_m": 2000,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "family"
+  ],
+  "best_months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Queen of the Hills with Himalayan views.",
+  "aliases": [
+   "dehradun",
+   "landour"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "mussoorie-a1",
+    "destination_id": "mussoorie",
+    "name": "Kempty Falls",
+    "lat": 30.39,
+    "lon": 78.03,
+    "category": "nature",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mussoorie-a2",
+    "destination_id": "mussoorie",
+    "name": "Camel's Back Road and Gun Hill",
+    "lat": 30.46,
+    "lon": 78.08,
+    "category": "viewpoint",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "mussoorie-a3",
+    "destination_id": "mussoorie",
+    "name": "Robber's Cave Dehradun",
+    "lat": 30.38,
+    "lon": 78.07,
+    "category": "nature",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "adventure",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Mussoorie_and_Dehradun",
+  "source_tier": "community"
+ },
+ {
+  "id": "nainital",
+  "name": "Nainital",
+  "state": "Uttarakhand",
+  "region": "uttarakhand",
+  "lat": 29.39,
+  "lon": 79.45,
+  "altitude_m": 2000,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "lakes",
+   "romantic"
+  ],
+  "best_months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Lake town ringed by Kumaon hills.",
+  "aliases": [
+   "naini tal",
+   "bhimtal"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "nainital-a1",
+    "destination_id": "nainital",
+    "name": "Naini Lake Boating",
+    "lat": 29.39,
+    "lon": 79.46,
+    "category": "lake",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "lakes",
+     "boat"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "nainital-a2",
+    "destination_id": "nainital",
+    "name": "Naina Devi Temple",
+    "lat": 29.39,
+    "lon": 79.45,
+    "category": "spiritual",
+    "duration_min": 45,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "nainital-a3",
+    "destination_id": "nainital",
+    "name": "Snow View Point",
+    "lat": 29.4,
+    "lon": 79.45,
+    "category": "viewpoint",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Nainital",
+  "source_tier": "community"
+ },
+ {
+  "id": "jim_corbett",
+  "name": "Jim Corbett National Park",
+  "state": "Uttarakhand",
+  "region": "uttarakhand",
+  "lat": 29.53,
+  "lon": 78.77,
+  "altitude_m": 400,
+  "hill_roads": false,
+  "categories": [
+   "wildlife",
+   "nature",
+   "adventure"
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "closed_months": [
+   7,
+   8,
+   9
+  ],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "India's oldest national park, tigers and elephants.",
+  "aliases": [
+   "corbett",
+   "ramnagar"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Safari booking",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "jim_corbett-a1",
+    "destination_id": "jim_corbett",
+    "name": "Jeep Safari at Jhirna or Bijrani",
+    "lat": 29.45,
+    "lon": 78.9,
+    "category": "wildlife",
+    "duration_min": 240,
+    "effort": "low",
+    "tags": [
+     "safari",
+     "wildlife"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "jim_corbett-a2",
+    "destination_id": "jim_corbett",
+    "name": "Corbett Falls",
+    "lat": 29.45,
+    "lon": 79.04,
+    "category": "nature",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Jim_Corbett_National_Park",
+  "source_tier": "community"
+ },
+ {
+  "id": "kedarnath",
+  "name": "Kedarnath and Badrinath (Char Dham)",
+  "state": "Uttarakhand",
+  "region": "uttarakhand",
+  "lat": 30.73,
+  "lon": 79.07,
+  "altitude_m": 3583,
+  "hill_roads": true,
+  "categories": [
+   "spiritual",
+   "hills",
+   "trekking"
+  ],
+  "best_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "closed_months": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "road_closed_months": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "price_tier": "mid",
+  "tagline": "Himalayan pilgrimage, open only from May to October.",
+  "aliases": [
+   "badrinath",
+   "char dham",
+   "chardham",
+   "gangotri",
+   "yamunotri"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Char Dham registration",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "kedarnath-a1",
+    "destination_id": "kedarnath",
+    "name": "Kedarnath Temple",
+    "lat": 30.74,
+    "lon": 79.07,
+    "category": "spiritual",
+    "duration_min": 360,
+    "effort": "high",
+    "tags": [
+     "spiritual",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kedarnath-a2",
+    "destination_id": "kedarnath",
+    "name": "Badrinath Temple",
+    "lat": 30.74,
+    "lon": 79.49,
+    "category": "spiritual",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Kedarnath_and_Badrinath",
+  "source_tier": "community"
+ },
+ {
+  "id": "valley_of_flowers",
+  "name": "Valley of Flowers and Hemkund Sahib",
+  "state": "Uttarakhand",
+  "region": "uttarakhand",
+  "lat": 30.73,
+  "lon": 79.6,
+  "altitude_m": 3600,
+  "hill_roads": true,
+  "categories": [
+   "nature",
+   "trekking",
+   "hills"
+  ],
+  "best_months": [
+   7,
+   8,
+   9
+  ],
+  "closed_months": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "road_closed_months": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "price_tier": "budget",
+  "tagline": "UNESCO alpine meadow in full bloom from July to September.",
+  "aliases": [
+   "hemkund sahib",
+   "ghangaria"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Entry permit",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "valley_of_flowers-a1",
+    "destination_id": "valley_of_flowers",
+    "name": "Valley of Flowers Trek",
+    "lat": 30.73,
+    "lon": 79.61,
+    "category": "trek",
+    "duration_min": 420,
+    "effort": "high",
+    "tags": [
+     "trekking",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "valley_of_flowers-a2",
+    "destination_id": "valley_of_flowers",
+    "name": "Hemkund Sahib",
+    "lat": 30.7,
+    "lon": 79.61,
+    "category": "spiritual",
+    "duration_min": 360,
+    "effort": "high",
+    "tags": [
+     "spiritual",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Valley_of_Flowers_and_Hemkund_Sahib",
+  "source_tier": "community"
+ },
+ {
+  "id": "auli",
+  "name": "Auli",
+  "state": "Uttarakhand",
+  "region": "uttarakhand",
+  "lat": 30.53,
+  "lon": 79.57,
+  "altitude_m": 2800,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "snow",
+   "adventure"
+  ],
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Skiing slopes with views of Nanda Devi.",
+  "aliases": [
+   "joshimath"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "auli-a1",
+    "destination_id": "auli",
+    "name": "Auli Ropeway and Ski Slopes",
+    "lat": 30.53,
+    "lon": 79.57,
+    "category": "adventure",
+    "duration_min": 180,
+    "effort": "moderate",
+    "tags": [
+     "snow",
+     "adventure"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "auli-a2",
+    "destination_id": "auli",
+    "name": "Gorson Bugyal Trek",
+    "lat": 30.54,
+    "lon": 79.59,
+    "category": "trek",
+    "duration_min": 300,
+    "effort": "moderate",
+    "tags": [
+     "trekking",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Auli",
+  "source_tier": "community"
+ },
+ {
+  "id": "khajuraho",
+  "name": "Khajuraho",
+  "state": "Madhya Pradesh",
+  "region": "madhya_pradesh",
+  "lat": 24.85,
+  "lon": 79.92,
+  "altitude_m": 280,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "UNESCO temples famed for their sculpture.",
+  "aliases": [],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "khajuraho-a1",
+    "destination_id": "khajuraho",
+    "name": "Western Group of Temples",
+    "lat": 24.85,
+    "lon": 79.92,
+    "category": "heritage",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "khajuraho-a2",
+    "destination_id": "khajuraho",
+    "name": "Light and Sound Show",
+    "lat": 24.85,
+    "lon": 79.92,
+    "category": "culture",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Khajuraho",
+  "source_tier": "community"
+ },
+ {
+  "id": "bhopal_sanchi",
+  "name": "Bhopal and Sanchi",
+  "state": "Madhya Pradesh",
+  "region": "madhya_pradesh",
+  "lat": 23.26,
+  "lon": 77.41,
+  "altitude_m": 500,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "lakes",
+   "spiritual"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "City of lakes with the UNESCO Buddhist stupa at Sanchi.",
+  "aliases": [
+   "bhopal",
+   "sanchi",
+   "bhimbetka"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "bhopal_sanchi-a1",
+    "destination_id": "bhopal_sanchi",
+    "name": "Sanchi Stupa",
+    "lat": 23.48,
+    "lon": 77.74,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "bhopal_sanchi-a2",
+    "destination_id": "bhopal_sanchi",
+    "name": "Upper Lake Bhopal",
+    "lat": 23.26,
+    "lon": 77.37,
+    "category": "lake",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "lakes",
+     "boat"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "bhopal_sanchi-a3",
+    "destination_id": "bhopal_sanchi",
+    "name": "Bhimbetka Rock Shelters",
+    "lat": 22.94,
+    "lon": 77.61,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Bhopal_and_Sanchi",
+  "source_tier": "community"
+ },
+ {
+  "id": "indore_ujjain",
+  "name": "Indore and Ujjain",
+  "state": "Madhya Pradesh",
+  "region": "madhya_pradesh",
+  "lat": 22.72,
+  "lon": 75.86,
+  "altitude_m": 550,
+  "hill_roads": false,
+  "categories": [
+   "food",
+   "spiritual",
+   "heritage"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Street food capital and Mahakaleshwar Jyotirlinga.",
+  "aliases": [
+   "indore",
+   "ujjain",
+   "mahakal"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "indore_ujjain-a1",
+    "destination_id": "indore_ujjain",
+    "name": "Mahakaleshwar Temple",
+    "lat": 23.18,
+    "lon": 75.77,
+    "category": "spiritual",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "indore_ujjain-a2",
+    "destination_id": "indore_ujjain",
+    "name": "Sarafa Bazaar Night Food Market",
+    "lat": 22.72,
+    "lon": 75.86,
+    "category": "city",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "food"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "indore_ujjain-a3",
+    "destination_id": "indore_ujjain",
+    "name": "Rajwada Palace",
+    "lat": 22.72,
+    "lon": 75.86,
+    "category": "heritage",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Indore_and_Ujjain",
+  "source_tier": "community"
+ },
+ {
+  "id": "orchha_gwalior",
+  "name": "Orchha and Gwalior",
+  "state": "Madhya Pradesh",
+  "region": "madhya_pradesh",
+  "lat": 25.35,
+  "lon": 78.64,
+  "altitude_m": 240,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "culture",
+   "adventure"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Bundela palaces on the Betwa and Gwalior's hill fort.",
+  "aliases": [
+   "orchha",
+   "gwalior"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "orchha_gwalior-a1",
+    "destination_id": "orchha_gwalior",
+    "name": "Orchha Fort Complex and Jahangir Mahal",
+    "lat": 25.35,
+    "lon": 78.64,
+    "category": "heritage",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "orchha_gwalior-a2",
+    "destination_id": "orchha_gwalior",
+    "name": "Gwalior Fort",
+    "lat": 26.23,
+    "lon": 78.17,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "orchha_gwalior-a3",
+    "destination_id": "orchha_gwalior",
+    "name": "Betwa River Rafting",
+    "lat": 25.35,
+    "lon": 78.64,
+    "category": "adventure",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "adventure"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Orchha_and_Gwalior",
+  "source_tier": "community"
+ },
+ {
+  "id": "bandhavgarh",
+  "name": "Bandhavgarh and Kanha",
+  "state": "Madhya Pradesh",
+  "region": "madhya_pradesh",
+  "lat": 23.72,
+  "lon": 81.03,
+  "altitude_m": 440,
+  "hill_roads": false,
+  "categories": [
+   "wildlife",
+   "nature"
+  ],
+  "best_months": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "closed_months": [
+   7,
+   8,
+   9
+  ],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Some of India's best tiger sightings.",
+  "aliases": [
+   "kanha",
+   "pench",
+   "umaria"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Safari booking",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "bandhavgarh-a1",
+    "destination_id": "bandhavgarh",
+    "name": "Bandhavgarh Tiger Safari",
+    "lat": 23.72,
+    "lon": 81.03,
+    "category": "wildlife",
+    "duration_min": 240,
+    "effort": "low",
+    "tags": [
+     "safari",
+     "wildlife"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "bandhavgarh-a2",
+    "destination_id": "bandhavgarh",
+    "name": "Bandhavgarh Fort",
+    "lat": 23.69,
+    "lon": 81.03,
+    "category": "heritage",
+    "duration_min": 90,
+    "effort": "moderate",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Bandhavgarh_and_Kanha",
+  "source_tier": "community"
+ },
+ {
+  "id": "chitrakote",
+  "name": "Chitrakote Falls (Bastar)",
+  "state": "Chhattisgarh",
+  "region": "chhattisgarh",
+  "lat": 19.21,
+  "lon": 81.7,
+  "altitude_m": 300,
+  "hill_roads": false,
+  "categories": [
+   "nature",
+   "culture"
+  ],
+  "best_months": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "India's widest waterfall and Bastar tribal culture.",
+  "aliases": [
+   "bastar",
+   "jagdalpur"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "chitrakote-a1",
+    "destination_id": "chitrakote",
+    "name": "Chitrakote Falls",
+    "lat": 19.21,
+    "lon": 81.7,
+    "category": "nature",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "nature",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "chitrakote-a2",
+    "destination_id": "chitrakote",
+    "name": "Kanger Valley National Park",
+    "lat": 18.88,
+    "lon": 81.97,
+    "category": "wildlife",
+    "duration_min": 180,
+    "effort": "moderate",
+    "tags": [
+     "nature",
+     "wildlife"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Chitrakote_Falls",
+  "source_tier": "community"
+ },
+ {
+  "id": "puri_konark",
+  "name": "Puri and Konark",
+  "state": "Odisha",
+  "region": "odisha",
+  "lat": 19.81,
+  "lon": 85.83,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "beach",
+   "heritage"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Jagannath Temple, Sun Temple and a pilgrim beach.",
+  "aliases": [
+   "puri",
+   "konark",
+   "jagannath"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "puri_konark-a1",
+    "destination_id": "puri_konark",
+    "name": "Jagannath Temple Puri",
+    "lat": 19.8,
+    "lon": 85.82,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "puri_konark-a2",
+    "destination_id": "puri_konark",
+    "name": "Konark Sun Temple",
+    "lat": 19.89,
+    "lon": 86.09,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "puri_konark-a3",
+    "destination_id": "puri_konark",
+    "name": "Puri Beach",
+    "lat": 19.8,
+    "lon": 85.83,
+    "category": "beach",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Puri_and_Konark",
+  "source_tier": "community"
+ },
+ {
+  "id": "bhubaneswar",
+  "name": "Bhubaneswar and Chilika",
+  "state": "Odisha",
+  "region": "odisha",
+  "lat": 20.3,
+  "lon": 85.82,
+  "altitude_m": 45,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "spiritual",
+   "nature"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Temple city plus the Chilika lagoon.",
+  "aliases": [
+   "chilika",
+   "bhubaneshwar"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "bhubaneswar-a1",
+    "destination_id": "bhubaneswar",
+    "name": "Lingaraj Temple",
+    "lat": 20.24,
+    "lon": 85.84,
+    "category": "spiritual",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "bhubaneswar-a2",
+    "destination_id": "bhubaneswar",
+    "name": "Udayagiri and Khandagiri Caves",
+    "lat": 20.26,
+    "lon": 85.78,
+    "category": "heritage",
+    "duration_min": 90,
+    "effort": "moderate",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "bhubaneswar-a3",
+    "destination_id": "bhubaneswar",
+    "name": "Chilika Lake Boat Ride",
+    "lat": 19.72,
+    "lon": 85.32,
+    "category": "lake",
+    "duration_min": 180,
+    "effort": "low",
+    "tags": [
+     "boat",
+     "nature",
+     "wildlife"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Bhubaneswar_and_Chilika",
+  "source_tier": "community"
+ },
+ {
+  "id": "kolkata_city",
+  "name": "Kolkata",
+  "state": "West Bengal",
+  "region": "west_bengal",
+  "lat": 22.57,
+  "lon": 88.36,
+  "altitude_m": 10,
+  "hill_roads": false,
+  "categories": [
+   "city",
+   "heritage",
+   "food",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Victoria Memorial, trams, sweets and the Howrah Bridge.",
+  "aliases": [
+   "kolkata",
+   "calcutta"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "kolkata_city-a1",
+    "destination_id": "kolkata_city",
+    "name": "Victoria Memorial",
+    "lat": 22.54,
+    "lon": 88.34,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kolkata_city-a2",
+    "destination_id": "kolkata_city",
+    "name": "Howrah Bridge and Flower Market",
+    "lat": 22.58,
+    "lon": 88.35,
+    "category": "city",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kolkata_city-a3",
+    "destination_id": "kolkata_city",
+    "name": "Kalighat and College Street",
+    "lat": 22.52,
+    "lon": 88.34,
+    "category": "culture",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "culture",
+     "food"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Kolkata",
+  "source_tier": "community"
+ },
+ {
+  "id": "sundarbans",
+  "name": "Sundarbans",
+  "state": "West Bengal",
+  "region": "west_bengal",
+  "lat": 21.95,
+  "lon": 88.9,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "wildlife",
+   "nature",
+   "adventure"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Mangrove delta and Royal Bengal tiger habitat.",
+  "aliases": [
+   "sunderbans"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Forest entry permit",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "sundarbans-a1",
+    "destination_id": "sundarbans",
+    "name": "Sundarbans Boat Safari",
+    "lat": 21.95,
+    "lon": 88.9,
+    "category": "wildlife",
+    "duration_min": 480,
+    "effort": "low",
+    "tags": [
+     "wildlife",
+     "boat",
+     "safari"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "sundarbans-a2",
+    "destination_id": "sundarbans",
+    "name": "Sajnekhali Watchtower",
+    "lat": 22.0,
+    "lon": 88.78,
+    "category": "viewpoint",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "wildlife"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Sundarbans",
+  "source_tier": "community"
+ },
+ {
+  "id": "bodhgaya",
+  "name": "Bodh Gaya and Rajgir",
+  "state": "Bihar",
+  "region": "bihar_jharkhand",
+  "lat": 24.7,
+  "lon": 84.99,
+  "altitude_m": 110,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "heritage"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Where the Buddha attained enlightenment, and the ruins of Nalanda.",
+  "aliases": [
+   "bodh gaya",
+   "gaya",
+   "nalanda",
+   "rajgir"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "bodhgaya-a1",
+    "destination_id": "bodhgaya",
+    "name": "Mahabodhi Temple",
+    "lat": 24.7,
+    "lon": 84.99,
+    "category": "spiritual",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "bodhgaya-a2",
+    "destination_id": "bodhgaya",
+    "name": "Nalanda University Ruins",
+    "lat": 25.14,
+    "lon": 85.44,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Bodh_Gaya_and_Rajgir",
+  "source_tier": "community"
+ },
+ {
+  "id": "ranchi",
+  "name": "Ranchi and Netarhat",
+  "state": "Jharkhand",
+  "region": "bihar_jharkhand",
+  "lat": 23.34,
+  "lon": 85.31,
+  "altitude_m": 650,
+  "hill_roads": false,
+  "categories": [
+   "nature",
+   "hills"
+  ],
+  "best_months": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Waterfalls of the Chota Nagpur plateau.",
+  "aliases": [
+   "netarhat",
+   "jharkhand"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "ranchi-a1",
+    "destination_id": "ranchi",
+    "name": "Hundru Falls",
+    "lat": 23.45,
+    "lon": 85.66,
+    "category": "nature",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "ranchi-a2",
+    "destination_id": "ranchi",
+    "name": "Jagannath Temple Ranchi",
+    "lat": 23.31,
+    "lon": 85.28,
+    "category": "spiritual",
+    "duration_min": 45,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Ranchi_and_Netarhat",
+  "source_tier": "community"
+ },
+ {
+  "id": "srinagar",
+  "name": "Srinagar and Gulmarg",
+  "state": "Jammu and Kashmir",
+  "region": "jammu_kashmir",
+  "lat": 34.08,
+  "lon": 74.8,
+  "altitude_m": 1585,
+  "hill_roads": true,
+  "categories": [
+   "lakes",
+   "nature",
+   "snow",
+   "romantic"
+  ],
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Dal Lake houseboats, Mughal gardens and Gulmarg's gondola.",
+  "aliases": [
+   "kashmir",
+   "gulmarg",
+   "dal lake",
+   "pahalgam",
+   "sonmarg"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "srinagar-a1",
+    "destination_id": "srinagar",
+    "name": "Dal Lake Shikara Ride",
+    "lat": 34.1,
+    "lon": 74.85,
+    "category": "lake",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "lakes",
+     "boat",
+     "romantic"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "srinagar-a2",
+    "destination_id": "srinagar",
+    "name": "Mughal Gardens (Shalimar, Nishat)",
+    "lat": 34.14,
+    "lon": 74.87,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "srinagar-a3",
+    "destination_id": "srinagar",
+    "name": "Gulmarg Gondola",
+    "lat": 34.05,
+    "lon": 74.38,
+    "category": "adventure",
+    "duration_min": 240,
+    "effort": "moderate",
+    "tags": [
+     "snow",
+     "adventure"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Srinagar_and_Gulmarg",
+  "source_tier": "community"
+ },
+ {
+  "id": "jammu_katra",
+  "name": "Jammu and Katra (Vaishno Devi)",
+  "state": "Jammu and Kashmir",
+  "region": "jammu_kashmir",
+  "lat": 32.99,
+  "lon": 74.93,
+  "altitude_m": 700,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "hills"
+  ],
+  "best_months": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Vaishno Devi pilgrimage trek from Katra.",
+  "aliases": [
+   "katra",
+   "vaishno devi",
+   "jammu"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Yatra registration",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "jammu_katra-a1",
+    "destination_id": "jammu_katra",
+    "name": "Vaishno Devi Temple",
+    "lat": 33.03,
+    "lon": 74.95,
+    "category": "spiritual",
+    "duration_min": 480,
+    "effort": "high",
+    "tags": [
+     "spiritual",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "jammu_katra-a2",
+    "destination_id": "jammu_katra",
+    "name": "Raghunath Temple Jammu",
+    "lat": 32.73,
+    "lon": 74.86,
+    "category": "spiritual",
+    "duration_min": 45,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Jammu_and_Katra",
+  "source_tier": "community"
+ },
+ {
+  "id": "amritsar",
+  "name": "Amritsar",
+  "state": "Punjab",
+  "region": "punjab_haryana",
+  "lat": 31.63,
+  "lon": 74.87,
+  "altitude_m": 230,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "food",
+   "history"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Golden Temple, Wagah border ceremony and Punjabi food.",
+  "aliases": [
+   "golden temple",
+   "wagah"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "amritsar-a1",
+    "destination_id": "amritsar",
+    "name": "Golden Temple (Harmandir Sahib)",
+    "lat": 31.62,
+    "lon": 74.88,
+    "category": "spiritual",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "spiritual",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "amritsar-a2",
+    "destination_id": "amritsar",
+    "name": "Wagah Border Ceremony",
+    "lat": 31.6,
+    "lon": 74.57,
+    "category": "culture",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "culture",
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "amritsar-a3",
+    "destination_id": "amritsar",
+    "name": "Jallianwala Bagh",
+    "lat": 31.62,
+    "lon": 74.88,
+    "category": "heritage",
+    "duration_min": 45,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Amritsar",
+  "source_tier": "community"
+ },
+ {
+  "id": "chandigarh_city",
+  "name": "Chandigarh",
+  "state": "Chandigarh",
+  "region": "punjab_haryana",
+  "lat": 30.73,
+  "lon": 76.78,
+  "altitude_m": 330,
+  "hill_roads": false,
+  "categories": [
+   "city",
+   "family",
+   "culture"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Le Corbusier's planned city with gardens and a rock garden.",
+  "aliases": [
+   "chandigarh"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "chandigarh_city-a1",
+    "destination_id": "chandigarh_city",
+    "name": "Rock Garden",
+    "lat": 30.75,
+    "lon": 76.81,
+    "category": "park",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "culture",
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "chandigarh_city-a2",
+    "destination_id": "chandigarh_city",
+    "name": "Sukhna Lake",
+    "lat": 30.74,
+    "lon": 76.82,
+    "category": "lake",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "lakes"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "chandigarh_city-a3",
+    "destination_id": "chandigarh_city",
+    "name": "Rose Garden Chandigarh",
+    "lat": 30.74,
+    "lon": 76.78,
+    "category": "park",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Chandigarh",
+  "source_tier": "community"
+ },
+ {
+  "id": "delhi_city",
+  "name": "Delhi",
+  "state": "Delhi",
+  "region": "delhi",
+  "lat": 28.61,
+  "lon": 77.21,
+  "altitude_m": 215,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "food",
+   "culture",
+   "city"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Red Fort, Humayun's Tomb, Chandni Chowk and Lutyens' Delhi.",
+  "aliases": [
+   "delhi",
+   "new delhi",
+   "old delhi",
+   "dilli"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "delhi_city-a1",
+    "destination_id": "delhi_city",
+    "name": "Red Fort",
+    "lat": 28.66,
+    "lon": 77.24,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "delhi_city-a2",
+    "destination_id": "delhi_city",
+    "name": "Humayun's Tomb",
+    "lat": 28.59,
+    "lon": 77.25,
+    "category": "heritage",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "history",
+     "architecture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "delhi_city-a3",
+    "destination_id": "delhi_city",
+    "name": "Chandni Chowk Food Walk",
+    "lat": 28.66,
+    "lon": 77.23,
+    "category": "city",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "food",
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "delhi_city-a4",
+    "destination_id": "delhi_city",
+    "name": "Qutub Minar",
+    "lat": 28.52,
+    "lon": 77.19,
+    "category": "heritage",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Delhi",
+  "source_tier": "community"
+ },
+ {
+  "id": "hyderabad_city",
+  "name": "Hyderabad",
+  "state": "Telangana",
+  "region": "andhra_telangana",
+  "lat": 17.38,
+  "lon": 78.48,
+  "altitude_m": 540,
+  "hill_roads": false,
+  "categories": [
+   "heritage",
+   "food",
+   "city"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Charminar, Golconda Fort and biryani.",
+  "aliases": [
+   "hyderabad",
+   "golconda"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "hyderabad_city-a1",
+    "destination_id": "hyderabad_city",
+    "name": "Charminar and Laad Bazaar",
+    "lat": 17.36,
+    "lon": 78.47,
+    "category": "heritage",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "history",
+     "shopping"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "hyderabad_city-a2",
+    "destination_id": "hyderabad_city",
+    "name": "Golconda Fort",
+    "lat": 17.38,
+    "lon": 78.4,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "hyderabad_city-a3",
+    "destination_id": "hyderabad_city",
+    "name": "Ramoji Film City",
+    "lat": 17.25,
+    "lon": 78.68,
+    "category": "family",
+    "duration_min": 360,
+    "effort": "low",
+    "tags": [
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Hyderabad",
+  "source_tier": "community"
+ },
+ {
+  "id": "tirupati",
+  "name": "Tirupati",
+  "state": "Andhra Pradesh",
+  "region": "andhra_telangana",
+  "lat": 13.63,
+  "lon": 79.42,
+  "altitude_m": 160,
+  "hill_roads": false,
+  "categories": [
+   "spiritual"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Venkateswara Temple on the Tirumala hills.",
+  "aliases": [
+   "tirumala",
+   "balaji"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Darshan booking",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "tirupati-a1",
+    "destination_id": "tirupati",
+    "name": "Tirumala Venkateswara Temple",
+    "lat": 13.68,
+    "lon": 79.35,
+    "category": "spiritual",
+    "duration_min": 300,
+    "effort": "moderate",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "tirupati-a2",
+    "destination_id": "tirupati",
+    "name": "Sri Venkateswara National Park",
+    "lat": 13.7,
+    "lon": 79.33,
+    "category": "nature",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Tirupati",
+  "source_tier": "community"
+ },
+ {
+  "id": "visakhapatnam",
+  "name": "Visakhapatnam and Araku Valley",
+  "state": "Andhra Pradesh",
+  "region": "andhra_telangana",
+  "lat": 17.69,
+  "lon": 83.22,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "beach",
+   "nature",
+   "hills"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Beaches, Borra Caves and a scenic train to Araku.",
+  "aliases": [
+   "vizag",
+   "araku",
+   "borra caves"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "visakhapatnam-a1",
+    "destination_id": "visakhapatnam",
+    "name": "Rushikonda Beach",
+    "lat": 17.78,
+    "lon": 83.38,
+    "category": "beach",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "visakhapatnam-a2",
+    "destination_id": "visakhapatnam",
+    "name": "Borra Caves",
+    "lat": 18.28,
+    "lon": 82.88,
+    "category": "nature",
+    "duration_min": 120,
+    "effort": "moderate",
+    "tags": [
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "visakhapatnam-a3",
+    "destination_id": "visakhapatnam",
+    "name": "Kailasagiri",
+    "lat": 17.75,
+    "lon": 83.34,
+    "category": "viewpoint",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Visakhapatnam_and_Araku_Valley",
+  "source_tier": "community"
+ },
+ {
+  "id": "andaman",
+  "name": "Andaman Islands (Port Blair, Havelock)",
+  "state": "Andaman and Nicobar",
+  "region": "andaman",
+  "lat": 11.62,
+  "lon": 92.73,
+  "altitude_m": 10,
+  "hill_roads": false,
+  "categories": [
+   "beach",
+   "adventure",
+   "nature"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "premium",
+  "tagline": "Turquoise water, coral reefs and scuba.",
+  "aliases": [
+   "port blair",
+   "havelock",
+   "swaraj dweep",
+   "neil island",
+   "andamans"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "andaman-a1",
+    "destination_id": "andaman",
+    "name": "Radhanagar Beach, Havelock",
+    "lat": 11.99,
+    "lon": 92.95,
+    "category": "beach",
+    "duration_min": 150,
+    "effort": "low",
+    "tags": [
+     "beach",
+     "nature",
+     "photography"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "andaman-a2",
+    "destination_id": "andaman",
+    "name": "Cellular Jail Light and Sound Show",
+    "lat": 11.67,
+    "lon": 92.75,
+    "category": "heritage",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "andaman-a3",
+    "destination_id": "andaman",
+    "name": "Scuba Diving at Havelock",
+    "lat": 11.98,
+    "lon": 92.99,
+    "category": "adventure",
+    "duration_min": 240,
+    "effort": "moderate",
+    "tags": [
+     "adventure"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Andaman_Islands",
+  "source_tier": "community"
+ },
+ {
+  "id": "diu",
+  "name": "Diu",
+  "state": "Daman and Diu",
+  "region": "gujarat",
+  "lat": 20.71,
+  "lon": 70.98,
+  "altitude_m": 5,
+  "hill_roads": false,
+  "categories": [
+   "beach",
+   "heritage"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Portuguese fort, quiet beaches and old churches.",
+  "aliases": [
+   "daman"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "diu-a1",
+    "destination_id": "diu",
+    "name": "Diu Fort",
+    "lat": 20.71,
+    "lon": 71.0,
+    "category": "heritage",
+    "duration_min": 90,
+    "effort": "low",
+    "tags": [
+     "history",
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "diu-a2",
+    "destination_id": "diu",
+    "name": "Nagoa Beach",
+    "lat": 20.7,
+    "lon": 70.9,
+    "category": "beach",
+    "duration_min": 120,
+    "effort": "low",
+    "tags": [
+     "family"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Diu",
+  "source_tier": "community"
+ },
+ {
+  "id": "ajmer",
+  "name": "Ajmer",
+  "state": "Rajasthan",
+  "region": "rajasthan",
+  "lat": 26.45,
+  "lon": 74.64,
+  "altitude_m": 480,
+  "hill_roads": false,
+  "categories": [
+   "spiritual",
+   "heritage"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Ajmer Sharif Dargah and Ana Sagar Lake.",
+  "aliases": [
+   "ajmer sharif"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "ajmer-a1",
+    "destination_id": "ajmer",
+    "name": "Ajmer Sharif Dargah",
+    "lat": 26.46,
+    "lon": 74.63,
+    "category": "spiritual",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "ajmer-a2",
+    "destination_id": "ajmer",
+    "name": "Ana Sagar Lake",
+    "lat": 26.47,
+    "lon": 74.62,
+    "category": "lake",
+    "duration_min": 60,
+    "effort": "low",
+    "tags": [
+     "lakes"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Ajmer",
+  "source_tier": "community"
+ },
+ {
+  "id": "kullu",
+  "name": "Kullu and Parvati Valley",
+  "state": "Himachal Pradesh",
+  "region": "himachal_ladakh",
+  "lat": 31.96,
+  "lon": 77.11,
+  "altitude_m": 1220,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "adventure"
+  ],
+  "best_months": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Apple orchards, river valleys and hot springs.",
+  "aliases": [
+   "kullu",
+   "manikaran",
+   "bir billing"
+  ],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "kullu-a1",
+    "destination_id": "kullu",
+    "name": "Manikaran Sahib",
+    "lat": 32.03,
+    "lon": 77.35,
+    "category": "spiritual",
+    "duration_min": 90,
+    "effort": "moderate",
+    "tags": [
+     "spiritual"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kullu-a2",
+    "destination_id": "kullu",
+    "name": "Great Himalayan National Park",
+    "lat": 31.73,
+    "lon": 77.46,
+    "category": "wildlife",
+    "duration_min": 240,
+    "effort": "high",
+    "tags": [
+     "nature",
+     "trekking"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Kullu_and_Parvati_Valley",
+  "source_tier": "community"
+ },
+ {
+  "id": "kohima",
+  "name": "Kohima and Hornbill Festival",
+  "state": "Nagaland",
+  "region": "northeast_sikkim",
+  "lat": 25.67,
+  "lon": 94.11,
+  "altitude_m": 1440,
+  "hill_roads": true,
+  "categories": [
+   "culture",
+   "hills",
+   "heritage"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "mid",
+  "tagline": "Naga heritage village and the December Hornbill Festival.",
+  "aliases": [
+   "nagaland",
+   "hornbill"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Inner Line Permit",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "kohima-a1",
+    "destination_id": "kohima",
+    "name": "Kisama Heritage Village",
+    "lat": 25.63,
+    "lon": 94.12,
+    "category": "culture",
+    "duration_min": 180,
+    "effort": "low",
+    "tags": [
+     "culture"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "kohima-a2",
+    "destination_id": "kohima",
+    "name": "Kohima War Cemetery",
+    "lat": 25.66,
+    "lon": 94.1,
+    "category": "heritage",
+    "duration_min": 45,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Kohima_and_Hornbill_Festival",
+  "source_tier": "community"
+ },
+ {
+  "id": "imphal",
+  "name": "Imphal and Loktak Lake",
+  "state": "Manipur",
+  "region": "northeast_sikkim",
+  "lat": 24.82,
+  "lon": 93.94,
+  "altitude_m": 790,
+  "hill_roads": false,
+  "categories": [
+   "lakes",
+   "culture",
+   "nature"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Floating phumdis on Loktak Lake.",
+  "aliases": [
+   "manipur",
+   "loktak"
+  ],
+  "permit": {
+   "required": true,
+   "name": "Inner Line Permit",
+   "lead_time_days": null,
+   "needs_verification": true,
+   "source_url": "OFFICIAL_SOURCE_PLACEHOLDER"
+  },
+  "attractions": [
+   {
+    "id": "imphal-a1",
+    "destination_id": "imphal",
+    "name": "Loktak Lake and Keibul Lamjao",
+    "lat": 24.5,
+    "lon": 93.8,
+    "category": "lake",
+    "duration_min": 180,
+    "effort": "low",
+    "tags": [
+     "lakes",
+     "boat",
+     "wildlife"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "imphal-a2",
+    "destination_id": "imphal",
+    "name": "Kangla Fort",
+    "lat": 24.81,
+    "lon": 93.95,
+    "category": "heritage",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "history"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Imphal_and_Loktak_Lake",
+  "source_tier": "community"
+ },
+ {
+  "id": "pachmarhi",
+  "name": "Pachmarhi",
+  "state": "Madhya Pradesh",
+  "region": "madhya_pradesh",
+  "lat": 22.47,
+  "lon": 78.43,
+  "altitude_m": 1060,
+  "hill_roads": true,
+  "categories": [
+   "hills",
+   "nature",
+   "adventure"
+  ],
+  "best_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "closed_months": [],
+  "road_closed_months": [],
+  "price_tier": "budget",
+  "tagline": "Satpura hill station with caves and waterfalls.",
+  "aliases": [],
+  "permit": null,
+  "attractions": [
+   {
+    "id": "pachmarhi-a1",
+    "destination_id": "pachmarhi",
+    "name": "Bee Falls",
+    "lat": 22.48,
+    "lon": 78.42,
+    "category": "nature",
+    "duration_min": 75,
+    "effort": "low",
+    "tags": [
+     "nature"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   },
+   {
+    "id": "pachmarhi-a2",
+    "destination_id": "pachmarhi",
+    "name": "Dhupgarh Sunset Point",
+    "lat": 22.43,
+    "lon": 78.44,
+    "category": "viewpoint",
+    "duration_min": 90,
+    "effort": "moderate",
+    "tags": [
+     "viewpoint"
+    ],
+    "entry_fee_inr": null,
+    "open_time": null,
+    "close_time": null,
+    "closed_weekdays": [],
+    "needs_verification": true
+   }
+  ],
+  "needs_verification": true,
+  "source_url": "https://en.wikivoyage.org/wiki/Pachmarhi",
+  "source_tier": "community"
  }
 ]

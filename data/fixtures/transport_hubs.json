@@ -158,5 +158,273 @@
  "ziro": {
   "rail": null,
   "air": "Guwahati"
+ },
+ "north_goa": {
+  "rail": "Thivim",
+  "air": "Goa (Mopa)"
+ },
+ "south_goa": {
+  "rail": "Madgaon Jn",
+  "air": "Goa (Dabolim)"
+ },
+ "kochi": {
+  "rail": "Ernakulam Jn",
+  "air": "Kochi"
+ },
+ "munnar": {
+  "rail": "Aluva",
+  "air": "Kochi"
+ },
+ "alleppey": {
+  "rail": "Alappuzha",
+  "air": "Kochi"
+ },
+ "thekkady": {
+  "rail": "Kottayam",
+  "air": "Madurai"
+ },
+ "varkala": {
+  "rail": "Varkala Sivagiri",
+  "air": "Thiruvananthapuram"
+ },
+ "wayanad": {
+  "rail": "Kozhikode",
+  "air": "Kozhikode"
+ },
+ "bengaluru_city": {
+  "rail": "Bengaluru City Jn",
+  "air": "Bengaluru"
+ },
+ "mysuru": {
+  "rail": "Mysuru Jn",
+  "air": "Bengaluru"
+ },
+ "hampi": {
+  "rail": "Hosapete Jn",
+  "air": "Hubballi"
+ },
+ "coorg": {
+  "rail": "Mysuru Jn",
+  "air": "Mangaluru"
+ },
+ "gokarna": {
+  "rail": "Gokarna Road",
+  "air": "Goa (Dabolim)"
+ },
+ "chennai_city": {
+  "rail": "Chennai Central",
+  "air": "Chennai"
+ },
+ "mahabalipuram": {
+  "rail": "Chengalpattu",
+  "air": "Chennai"
+ },
+ "madurai": {
+  "rail": "Madurai Jn",
+  "air": "Madurai"
+ },
+ "thanjavur": {
+  "rail": "Thanjavur Jn",
+  "air": "Tiruchirappalli"
+ },
+ "rameswaram": {
+  "rail": "Rameswaram",
+  "air": "Madurai"
+ },
+ "kanyakumari": {
+  "rail": "Kanniyakumari",
+  "air": "Thiruvananthapuram"
+ },
+ "ooty": {
+  "rail": "Mettupalayam",
+  "air": "Coimbatore"
+ },
+ "kodaikanal": {
+  "rail": "Kodai Road",
+  "air": "Madurai"
+ },
+ "pondicherry": {
+  "rail": "Puducherry",
+  "air": "Chennai"
+ },
+ "mumbai_city": {
+  "rail": "Mumbai CSMT",
+  "air": "Mumbai"
+ },
+ "ajanta_ellora": {
+  "rail": "Chhatrapati Sambhajinagar",
+  "air": "Chhatrapati Sambhajinagar"
+ },
+ "lonavala": {
+  "rail": "Lonavala",
+  "air": "Pune"
+ },
+ "mahabaleshwar": {
+  "rail": "Satara",
+  "air": "Pune"
+ },
+ "pune_city": {
+  "rail": "Pune Jn",
+  "air": "Pune"
+ },
+ "nashik": {
+  "rail": "Nashik Road",
+  "air": "Shirdi"
+ },
+ "agra": {
+  "rail": "Agra Cantt",
+  "air": "Agra"
+ },
+ "varanasi": {
+  "rail": "Varanasi Jn",
+  "air": "Varanasi"
+ },
+ "lucknow_city": {
+  "rail": "Lucknow Charbagh",
+  "air": "Lucknow"
+ },
+ "ayodhya": {
+  "rail": "Ayodhya Dham",
+  "air": "Ayodhya"
+ },
+ "mathura_vrindavan": {
+  "rail": "Mathura Jn",
+  "air": "Agra"
+ },
+ "rishikesh": {
+  "rail": "Haridwar Jn",
+  "air": "Dehradun"
+ },
+ "mussoorie": {
+  "rail": "Dehradun",
+  "air": "Dehradun"
+ },
+ "nainital": {
+  "rail": "Kathgodam",
+  "air": "Pantnagar"
+ },
+ "jim_corbett": {
+  "rail": "Ramnagar",
+  "air": "Pantnagar"
+ },
+ "kedarnath": {
+  "rail": "Haridwar Jn",
+  "air": "Dehradun"
+ },
+ "valley_of_flowers": {
+  "rail": "Haridwar Jn",
+  "air": "Dehradun"
+ },
+ "auli": {
+  "rail": "Haridwar Jn",
+  "air": "Dehradun"
+ },
+ "khajuraho": {
+  "rail": "Khajuraho",
+  "air": "Khajuraho"
+ },
+ "bhopal_sanchi": {
+  "rail": "Bhopal Jn",
+  "air": "Bhopal"
+ },
+ "indore_ujjain": {
+  "rail": "Indore Jn",
+  "air": "Indore"
+ },
+ "orchha_gwalior": {
+  "rail": "Jhansi Jn",
+  "air": "Gwalior"
+ },
+ "bandhavgarh": {
+  "rail": "Umaria",
+  "air": "Jabalpur"
+ },
+ "chitrakote": {
+  "rail": "Jagdalpur",
+  "air": "Raipur"
+ },
+ "puri_konark": {
+  "rail": "Puri",
+  "air": "Bhubaneswar"
+ },
+ "bhubaneswar": {
+  "rail": "Bhubaneswar",
+  "air": "Bhubaneswar"
+ },
+ "kolkata_city": {
+  "rail": "Howrah Jn",
+  "air": "Kolkata"
+ },
+ "sundarbans": {
+  "rail": "Canning",
+  "air": "Kolkata"
+ },
+ "bodhgaya": {
+  "rail": "Gaya Jn",
+  "air": "Gaya"
+ },
+ "ranchi": {
+  "rail": "Ranchi Jn",
+  "air": "Ranchi"
+ },
+ "srinagar": {
+  "rail": "Jammu Tawi",
+  "air": "Srinagar"
+ },
+ "jammu_katra": {
+  "rail": "Jammu Tawi",
+  "air": "Jammu"
+ },
+ "amritsar": {
+  "rail": "Amritsar Jn",
+  "air": "Amritsar"
+ },
+ "chandigarh_city": {
+  "rail": "Chandigarh",
+  "air": "Chandigarh"
+ },
+ "delhi_city": {
+  "rail": "New Delhi",
+  "air": "Delhi"
+ },
+ "hyderabad_city": {
+  "rail": "Hyderabad Deccan",
+  "air": "Hyderabad"
+ },
+ "tirupati": {
+  "rail": "Tirupati",
+  "air": "Tirupati"
+ },
+ "visakhapatnam": {
+  "rail": "Visakhapatnam",
+  "air": "Visakhapatnam"
+ },
+ "andaman": {
+  "rail": null,
+  "air": "Port Blair"
+ },
+ "diu": {
+  "rail": "Delwada",
+  "air": "Diu"
+ },
+ "ajmer": {
+  "rail": "Ajmer Jn",
+  "air": "Jaipur"
+ },
+ "kullu": {
+  "rail": "Joginder Nagar",
+  "air": "Kullu-Manali"
+ },
+ "kohima": {
+  "rail": "Dimapur",
+  "air": "Dimapur"
+ },
+ "imphal": {
+  "rail": null,
+  "air": "Imphal"
+ },
+ "pachmarhi": {
+  "rail": "Pipariya",
+  "air": "Bhopal"
  }
 }

@@ -18,7 +18,7 @@ INTEREST_WORDS = {
     "kila": "heritage", "wildlife": "wildlife", "safari": "safari", "tiger": "wildlife", "jungle": "wildlife", "trek": "trekking",
     "trekking": "trekking", "adventure": "adventure", "lake": "lakes", "lakes": "lakes", "jheel": "lakes", "desert": "desert",
     "food": "food", "street food": "food", "shopping": "shopping", "photography": "photography", "culture": "culture", "nature": "nature",
-    "snow": "snow", "hills": "hills", "hill": "hills", "romantic": "romantic", "craft": "craft", "tea": "tea", "bazaar": "shopping",
+    "beach": "beach", "beaches": "beach", "snow": "snow", "hills": "hills", "hill": "hills", "romantic": "romantic", "craft": "craft", "tea": "tea", "bazaar": "shopping",
 }
 REGION_WORDS = {"himachal": "himachal pradesh", "northeast": "northeast sikkim", "north east": "northeast sikkim", "kutch": "gujarat",
                 "ladakh": "ladakh"}

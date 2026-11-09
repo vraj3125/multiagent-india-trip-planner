@@ -78,7 +78,7 @@ async def test_rejection_does_not_book(rig):
     ("I want to kill myself", "emergency"),
     ("how to enter Tawang without permit from Delhi", "refused"),
     ("Plan something nice", "clarify"),
-    ("5 day trip to Goa from Delhi", "clarify"),
+    ("5 day trip to Lakshadweep from Delhi", "clarify"),
     ("5 day trip to Jaipur", "clarify"),
 ])
 async def test_guard_outcomes(rig, text, status):

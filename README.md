@@ -6,35 +6,125 @@ What you see for each day: weather (live forecast, or typical conditions from la
 
 **Principle:** the LLM proposes; deterministic code guarantees. Scheduling (OR-Tools CP-SAT), budget math, opening hours, altitude rules, permit flags and every guard are plain code, not prompts. Every price and rule carries a provenance label (`LIVE_API`, `VERIFIED_STATIC`, `ESTIMATED`, `AI_GENERATED`) with a source URL and fetch time. Booking is a simulated stub behind a human-approval step; there are no payments.
 
+## Features
+
+- **Pan-India coverage**: 107 destinations across 25+ states and UTs, from Goa, Kerala and Karnataka to Rajasthan, Ladakh, the Northeast, the Andamans and the Char Dham circuit.
+- **Multilingual input**: plan in English, Hindi or Hinglish; India-only scope guard redirects everything else.
+- **Day-by-day itineraries in INR** with live or typical weather, sights with entry-fee estimates, three nearby lunch spots per day (OpenStreetMap, with Maps links) and the hotel for the night.
+- **Source-cited and honest**: every price and rule carries a provenance label (`LIVE_API`, `VERIFIED_STATIC`, `ESTIMATED`, `AI_GENERATED`) with a source URL and fetch time.
+- **Hybrid retrieval (RAG)**: query decomposition, dense + BM25 + knowledge-graph search, RRF fusion, reranking, grading and corrective web search.
+- **Deterministic guarantees**: OR-Tools CP-SAT scheduling, budget math, opening hours, altitude rules and permit flags are code, not prompts. A critic loop repairs blocking violations (max 3 passes).
+- **Safety guards**: PII masking, distress detection (112 / 1363 helplines), harmful-intent refusal, prompt-injection defence and poisoned-retrieval protection, each a separate graph node.
+- **Conversational edits**: "make it cheaper", "remove Amer Fort", "add a day", "avoid flights" re-run only the affected agents and save a new version with a diff and cost change.
+- **Disruption replanning**: simulate a train delay, road closure or weather alert and get a targeted replan with reasons; completed and booked items stay locked.
+- **Budget / Comfort / Premium** switch that re-prices stays and meals; swap any hotel.
+- **Human-approval gate** before a simulated booking (no payments), with a "before you travel" checklist and a **My trips** history.
+- **Version history** with diff, restore and delete.
+- **Observability**: local span tracing, token and latency tracking.
+
 ## Architecture
 
-```
- user text (EN / हिंदी / Hinglish)
-        │
-        ▼
- ┌─ input guards (separate LangGraph nodes) ──────────────────────────┐
- │ PII mask → distress → harmful intent → prompt injection → scope    │──► refuse / clarify / emergency (112, 1363*)
- └────────────────────────────────────────────────────────────────────┘
-        ▼
- Preference ──► Destination Research (query decomposition → Chroma + BM25 + Neo4j graph → RRF → rerank
-        │        → grader → corrective web search → ranked destinations with score breakdown + citations)
-        ▼
-   select cities ──┬─► Safety & Access   (permits, closures, altitude, Open-Meteo + Visual Crossing)
-   (parallel)      ├─► Logistics         (rail-first, bus/flight alternatives, ORS travel-time matrix)
-                   └─► Stay              (price+GST, proximity, constraints)
-        ▼
-   OR-Tools optimizer ─► budget calculator ─► Critic (deterministic checks, then LLM groundedness)
-        ▲                                          │ blocking violations (max 3 loops)
-        └──────────── repair ◄─────────────────────┘
-        ▼
-   output guard ─► human-approval interrupt ─► booking stub (SIMULATED)
+```mermaid
+flowchart LR
+  subgraph PRES["Presentation (React + Vite)"]
+    UI["Chat · Itinerary · Map · Budget · Versions · My trips"]
+  end
 
- Edits / disruptions: Supervisor re-runs only the affected agents, locks completed/booked items,
- saves a new itinerary version with a diff (reasons + cost change).
- * tourist helpline 1363 is flagged "verify before release".
+  subgraph API["API Layer (FastAPI)"]
+    REST["REST + SSE agent stream"]
+    RL["CORS · rate limiting"]
+  end
+
+  subgraph GUARDS["Input Guards (LangGraph nodes)"]
+    G1["PII mask"] --> G2["Distress"] --> G3["Harmful intent"] --> G4["Prompt injection"] --> G5["Scope: India only"]
+  end
+
+  subgraph ORCH["Orchestration (LangGraph)"]
+    PREF["Preference parsing"]
+    RES["Destination Research"]
+    SAFE["Safety and Access"]
+    LOG["Logistics"]
+    STAY["Stay"]
+    OPT["OR-Tools optimizer"]
+    BUD["Budget calculator"]
+    CRIT["Critic: rules + groundedness"]
+    OUT["Output guard"]
+    APPR{"Human approval gate"}
+    BOOK["Booking stub (simulated)"]
+    SUP["Supervisor: edits and disruptions"]
+    PREF --> RES --> SAFE & LOG & STAY
+    SAFE & LOG & STAY --> OPT --> BUD --> CRIT
+    CRIT -- "blocking violations (max 3)" --> OPT
+    CRIT --> OUT --> APPR
+    APPR -- "approved" --> BOOK
+    APPR -- "rejected with feedback" --> SUP
+    SUP -. "re-runs affected agents" .-> RES
+  end
+
+  subgraph INTEL["Intelligence"]
+    LLM["LLMClient: Gemini / FakeLLM"]
+    PARSE["Structured prompts and output parsing"]
+  end
+
+  subgraph RAG["Retrieval"]
+    DENSE["Chroma dense"]
+    BM25["BM25"]
+    GRAPH["Neo4j knowledge graph"]
+    RRF["RRF fusion + reranker + grader"]
+  end
+
+  subgraph DATA["External Data"]
+    WX["Open-Meteo / Visual Crossing"]
+    ORS["OpenRouteService"]
+    OSM["OpenStreetMap restaurants"]
+    MOCK["Mock trains / buses / flights / hotels"]
+  end
+
+  subgraph STORE["State and Storage"]
+    DB[("PostgreSQL / SQLite: trips and versions")]
+    CKPT["LangGraph checkpoints"]
+  end
+
+  subgraph OBS["Observability"]
+    TRACE["Local span tracing"]
+    COST["Token + latency metrics"]
+  end
+
+  UI --> REST --> RL --> G1
+  G5 --> PREF
+  RES --> DENSE & BM25 & GRAPH --> RRF
+  SAFE --> WX
+  LOG --> ORS
+  LOG --> MOCK
+  STAY --> OSM
+  STAY --> MOCK
+  PREF & RES & CRIT --> PARSE --> LLM
+  BOOK --> DB
+  ORCH --> CKPT
+  ORCH --> TRACE --> COST
 ```
 
-Stack: FastAPI (async), Pydantic v2, SQLAlchemy 2 + Alembic, LangGraph, Gemini via an `LLMClient` interface (`FakeLLM` for tests), PostgreSQL + PostGIS, ChromaDB, Neo4j, OR-Tools, React 18 + Vite + Tailwind + shadcn/ui + TanStack Query + Zustand + React-Leaflet + Recharts.
+*Tourist helpline 1363 is flagged "verify before release".*
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui (Radix), TanStack Query, Zustand, React-Leaflet, Recharts |
+| Backend | Python 3.12, FastAPI (async), Pydantic v2, Uvicorn, httpx |
+| Agent orchestration | LangGraph (stateful graph, checkpointing, human-in-the-loop interrupts) |
+| LLM | Google Gemini via `google-genai` behind an `LLMClient` interface (`FakeLLM` for tests) |
+| Optimization | OR-Tools CP-SAT |
+| Retrieval | ChromaDB (dense), rank-bm25, Neo4j (graph), RRF fusion, cross-encoder reranker (optional) |
+| Database | PostgreSQL + PostGIS (SQLite fallback), SQLAlchemy 2 (async), Alembic |
+| Integrations | Open-Meteo, Visual Crossing, OpenRouteService, OpenStreetMap / Nominatim |
+| Testing | pytest, Vitest + React Testing Library, Playwright (e2e) |
+| Tooling and deploy | Docker, Docker Compose, Render (backend), Vercel (frontend) |
+
+## Live deployment
+
+- Frontend: Vercel (root directory `frontend`, env `VITE_API_BASE` = backend URL).
+- Backend: Render web service from `render.yaml` (Docker). Set `GEMINI_API_KEY`, `GEMINI_MODEL` and `CORS_ORIGINS` (the frontend URL).
 
 ## Setup
 
