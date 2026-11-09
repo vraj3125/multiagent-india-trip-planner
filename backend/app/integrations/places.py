@@ -29,9 +29,12 @@ class PlaceRegistry:
     def __init__(self, destinations: list[Destination]) -> None:
         hubs = json.loads((FIXTURES / "transport_hubs.json").read_text(encoding="utf-8"))
         self._p: dict[str, Place] = {}
+        self._aliases: dict[str, str] = {}
         for d in destinations:
             h = hubs.get(d.id, {})
             self._p[d.id] = Place(d.id, d.name, d.lat, d.lon, d.hill_roads, bool(h.get("rail")), bool(h.get("air")))
+            for a in d.aliases:
+                self._aliases.setdefault(a.lower(), d.id)
         self._origins: list[dict] = json.loads((FIXTURES / "origins.json").read_text(encoding="utf-8"))
         for o in self._origins:
             self._p[o["id"]] = Place(o["id"], o["name"], o["lat"], o["lon"], False, True, True)
@@ -55,4 +58,4 @@ class PlaceRegistry:
         for d in self._p.values():  # an origin may itself be a seeded city, e.g. Ahmedabad
             if t == d.name.lower():
                 return d.id
-        return None
+        return self._aliases.get(t)  # e.g. "goa" -> North Goa, "agra", "rishikesh"
