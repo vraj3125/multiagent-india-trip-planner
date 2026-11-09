@@ -7,6 +7,7 @@ from typing import Any, Awaitable, Callable
 from langgraph.types import interrupt
 
 from app.agents.critic import critique
+from app.agents.fidelity import check_request
 from app.booking.stub import simulate_booking
 from app.budget.calculator import compute_budget, suggest_swaps
 from app.graph.events import EventBus
@@ -270,6 +271,7 @@ class PlannerNodes:
         rep = check_output(it) if self.guards_on else None
         extra: list[Violation] = [v for v in (rep.violations if rep else []) if v not in it.violations]
         it.violations = [*it.violations, *extra]
+        it.request_check = check_request(it, self.d.kb)
         blockers = [v for v in it.violations if v.severity == "block"]
         if blockers:
             it.partial = True

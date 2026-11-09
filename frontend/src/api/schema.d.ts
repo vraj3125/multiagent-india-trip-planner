@@ -188,6 +188,26 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/trips/{trip_id}/versions/{v}/permanent": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        /**
+         * Purge Version
+         * @description Permanently delete a version from history. Irreversible; only versions already in history can be purged.
+         */
+        delete: operations["purge_version_trips__trip_id__versions__v__permanent_delete"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/trips/{trip_id}/versions/{v}/restore": {
         parameters: {
             query?: never;
@@ -492,6 +512,16 @@ export interface components {
             language: "en" | "hi" | "hinglish";
             /** Clarifying Question */
             clarifying_question?: string | null;
+            /**
+             * Explicit
+             * @default []
+             */
+            explicit: string[];
+            /**
+             * Missing
+             * @default []
+             */
+            missing: string[];
         };
         /**
          * Day
@@ -778,6 +808,11 @@ export interface components {
             meta: {
                 [key: string]: unknown;
             };
+            /**
+             * Request Check
+             * @default []
+             */
+            request_check: components["schemas"]["RequestCheck"][];
         };
         /**
          * Leg
@@ -850,6 +885,30 @@ export interface components {
              * @default []
              */
             citations: components["schemas"]["Citation"][];
+        };
+        /**
+         * RequestCheck
+         * @description One line of the "does the plan match what you asked for" report.
+         */
+        RequestCheck: {
+            /** Field */
+            field: string;
+            /** Label */
+            label: string;
+            /** Requested */
+            requested: string;
+            /** Delivered */
+            delivered: string;
+            /**
+             * Status
+             * @enum {string}
+             */
+            status: "met" | "adjusted" | "unmet" | "assumed";
+            /**
+             * Note
+             * @default
+             */
+            note: string;
         };
         /**
          * SourceChunk
@@ -1358,6 +1417,40 @@ export interface operations {
         };
     };
     archive_version_trips__trip_id__versions__v__delete: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                trip_id: string;
+                v: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        [key: string]: unknown;
+                    }[];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    purge_version_trips__trip_id__versions__v__permanent_delete: {
         parameters: {
             query?: never;
             header?: never;

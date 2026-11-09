@@ -422,6 +422,60 @@
     }
    }
   },
+  "/trips/{trip_id}/versions/{v}/permanent": {
+   "delete": {
+    "summary": "Purge Version",
+    "description": "Permanently delete a version from history. Irreversible; only versions already in history can be purged.",
+    "operationId": "purge_version_trips__trip_id__versions__v__permanent_delete",
+    "parameters": [
+     {
+      "name": "trip_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Trip Id"
+      }
+     },
+     {
+      "name": "v",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "V"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "additionalProperties": true
+         },
+         "title": "Response Purge Version Trips  Trip Id  Versions  V  Permanent Delete"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "/trips/{trip_id}/versions/{v}/restore": {
    "post": {
     "summary": "Restore Version",
@@ -1067,6 +1121,22 @@
        }
       ],
       "title": "Clarifying Question"
+     },
+     "explicit": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Explicit",
+      "default": []
+     },
+     "missing": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Missing",
+      "default": []
      }
     },
     "type": "object",
@@ -1584,6 +1654,14 @@
       "type": "object",
       "title": "Meta",
       "default": {}
+     },
+     "request_check": {
+      "items": {
+       "$ref": "#/components/schemas/RequestCheck"
+      },
+      "type": "array",
+      "title": "Request Check",
+      "default": []
      }
     },
     "type": "object",
@@ -1763,6 +1841,51 @@
     ],
     "title": "RankedDestination",
     "description": "A destination with score breakdown and explanation."
+   },
+   "RequestCheck": {
+    "properties": {
+     "field": {
+      "type": "string",
+      "title": "Field"
+     },
+     "label": {
+      "type": "string",
+      "title": "Label"
+     },
+     "requested": {
+      "type": "string",
+      "title": "Requested"
+     },
+     "delivered": {
+      "type": "string",
+      "title": "Delivered"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "met",
+       "adjusted",
+       "unmet",
+       "assumed"
+      ],
+      "title": "Status"
+     },
+     "note": {
+      "type": "string",
+      "title": "Note",
+      "default": ""
+     }
+    },
+    "type": "object",
+    "required": [
+     "field",
+     "label",
+     "requested",
+     "delivered",
+     "status"
+    ],
+    "title": "RequestCheck",
+    "description": "One line of the \"does the plan match what you asked for\" report."
    },
    "SourceChunk": {
     "properties": {

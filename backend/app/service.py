@@ -1,6 +1,7 @@
 """Application service: orchestrates the graph, versioned persistence, edits and disruptions for the API."""
 from __future__ import annotations
 
+import re
 import uuid
 from dataclasses import dataclass
 from typing import Any
@@ -10,6 +11,7 @@ from sqlalchemy.ext.asyncio import AsyncEngine
 
 from app.agents.disruption import DisruptionMonitor
 from app.agents.edits import EditInterpreter
+from app.agents.fidelity import check_request
 from app.config import Settings
 from app.db.repository import TripRepository, VersionError  # noqa: F401
 from app.db.session import create_all, make_engine, make_sessionmaker
@@ -54,6 +56,7 @@ class PlannerService:
         self.supervisor = Supervisor(self.nodes)
         self.monitor = DisruptionMonitor(deps, self.supervisor)
         self.edits = EditInterpreter(deps.preference, deps.kb)
+        self._pending: dict[str, tuple[str, list[str]]] = {}  # trip_id -> PII-masked request waiting for the user's answer to a clarifying question
 
     @classmethod
     async def create(cls, settings: Settings, config: PlannerConfig | None = None, **kw) -> "PlannerService":
@@ -82,8 +85,16 @@ class PlannerService:
     async def plan(self, text: str, trip_id: str | None = None) -> PlanResult:
         """Run the full graph up to the human-approval interrupt and persist version 1."""
         trip_id = trip_id or uuid.uuid4().hex[:12]
+        text = self._merge_answer(self._pending.get(trip_id), text)
         out = await self.graph.ainvoke({"trip_id": trip_id, "raw_text": text}, self._cfg(trip_id))
         status = out.get("status", "failed")
+        missing = out["constraints"].missing if status == "clarify" and out.get("constraints") else []
+        if missing:  # keep the request so the user's answer completes it instead of starting over
+            if len(self._pending) > 500:
+                self._pending.pop(next(iter(self._pending)))
+            self._pending[trip_id] = (mask_pii(text).text, missing)
+        else:
+            self._pending.pop(trip_id, None)
         self.bus.publish(trip_id, "supervisor", "finished", final_status=status)
         it: Itinerary | None = out.get("itinerary") if status == "awaiting_approval" else None
         if it is None:
@@ -93,6 +104,21 @@ class PlannerService:
         version = await self.repo.save_version(it, "initial plan", None)
         await self.repo.set_status(trip_id, "awaiting_approval")
         return PlanResult(trip_id, status, itinerary=it, version=version)
+
+    @staticmethod
+    def _merge_answer(pending: tuple[str, list[str]] | None, reply: str) -> str:
+        """Join the answer to a clarifying question onto the original request; a bare answer ("Delhi", "4") gets its keyword."""
+        if not pending:
+            return reply
+        text, missing = pending
+        r = reply.strip()
+        if missing == ["origin"] and len(r.split()) <= 3 and not re.search(r"from|se", r.lower()):
+            r = f"from {r}"
+        elif missing == ["duration"] and re.fullmatch(r"\d{1,2}", r):
+            r = f"{r} days"
+        elif missing == ["travellers"] and re.fullmatch(r"\d{1,2}", r):
+            r = f"{r} adults"
+        return f"{text}. {r}"
 
     # ------------------------------------------------------------------ approval
     async def approve(self, trip_id: str, approved: bool = True) -> PlanResult:
@@ -183,6 +209,7 @@ class PlannerService:
                     diff: dict | None = None) -> PlanResult:
         diff = diff or diff_itineraries(old, new, reasons)
         new.trip_id = trip_id
+        new.request_check = check_request(new, self.d.kb)
         version = await self.repo.save_version(new, reason[:200], diff)
         await self.repo.set_status(trip_id, "awaiting_approval")
         await self._rearm_approval(trip_id, new)

@@ -17,12 +17,14 @@ function Mountains() {
 interface Props {
   onPlan: (text: string) => void;
   planning: boolean;
+  /** True while we are waiting for the answer to a clarifying question. */
+  awaitingAnswer?: boolean;
   events: AgentEvent[];
   /** Latest assistant reply (a clarifying question or refusal) shown before any itinerary exists. */
   notice?: { text: string; tone?: string } | null;
 }
 
-export function Landing({ onPlan, planning, events, notice }: Props) {
+export function Landing({ onPlan, planning, awaitingAnswer, events, notice }: Props) {
   const [text, setText] = useState("");
 
   function submit(e: FormEvent) {
@@ -55,7 +57,7 @@ export function Landing({ onPlan, planning, events, notice }: Props) {
                 <textarea
                   data-testid="hero-input"
                   className="min-h-[64px] flex-1 resize-none rounded-lg bg-transparent p-3 text-sm outline-none placeholder:text-muted-foreground"
-                  placeholder="e.g. 5 day trip to Jaipur and Udaipur from Delhi starting 10 December 2026, 2 adults, budget 60000"
+                  placeholder={awaitingAnswer ? "Reply with the missing details, e.g. from Delhi, 4 days, 2 adults" : "e.g. 5 day trip to Jaipur and Udaipur from Delhi starting 10 December 2026, 2 adults, budget 60000"}
                   value={text}
                   onChange={(e) => setText(e.target.value)}
                   onKeyDown={(e) => {
@@ -64,7 +66,7 @@ export function Landing({ onPlan, planning, events, notice }: Props) {
                   aria-label="Describe your trip"
                 />
                 <Button type="submit" data-testid="hero-send" className="h-auto bg-accent px-6 py-3 text-base" disabled={!text.trim()}>
-                  <Compass className="h-5 w-5" /> Plan my trip
+                  <Compass className="h-5 w-5" /> {awaitingAnswer ? "Continue" : "Plan my trip"}
                 </Button>
               </div>
             )}

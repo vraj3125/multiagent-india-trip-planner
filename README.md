@@ -15,6 +15,8 @@ What you see for each day: weather (live forecast, or typical conditions from la
 - **Hybrid retrieval (RAG)**: query decomposition, dense + BM25 + knowledge-graph search, RRF fusion, reranking, grading and corrective web search.
 - **Deterministic guarantees**: OR-Tools CP-SAT scheduling, budget math, opening hours, altitude rules and permit flags are code, not prompts. A critic loop repairs blocking violations (max 3 passes).
 - **Safety guards**: PII masking, distress detection (112 / 1363 helplines), harmful-intent refusal, prompt-injection defence and poisoned-retrieval protection, each a separate graph node.
+- **Asks before it plans (human in the loop)**: if the request leaves out where you start, how many days, who travels or where to go, the planner asks one question listing exactly what is missing (set `REQUIRE_TRIP_DETAILS=false` to skip). Your reply is joined to the original request, so nothing has to be repeated; budget, dates, diet and interests stay optional.
+- **Request match report**: after planning, deterministic code compares every requirement you stated (places, origin, days, dates, budget, travellers, diet, pace, interests, transport, mobility) with the delivered plan and shows Matches / Adjusted / Not met, with the reason. Things you did not state are listed as assumptions, never enforced.
 - **Conversational edits**: "make it cheaper", "remove Amer Fort", "add a day", "avoid flights" re-run only the affected agents and save a new version with a diff and cost change.
 - **Disruption replanning**: simulate a train delay, road closure or weather alert and get a targeted replan with reasons; completed and booked items stay locked.
 - **Budget / Comfort / Premium** switch that re-prices stays and meals; swap any hotel.
