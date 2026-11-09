@@ -1,6 +1,8 @@
 """Critic/Verifier: deterministic feasibility checks first, then an LLM groundedness check. Returns structured violations."""
 from __future__ import annotations
 
+import logging
+
 from pydantic import BaseModel
 
 from app.guards.injection import UNTRUSTED_NOTICE, wrap_untrusted
@@ -8,6 +10,8 @@ from app.llm import LLMClient
 from app.models.schemas import Itinerary, Violation
 from app.optimizer.rules import EFFORT_RANK, HIGH_ALTITUDE_M, limits_for, sleeping_altitude_violations
 from app.retrieval.hybrid import KnowledgeBase
+
+logger = logging.getLogger(__name__)
 
 OUT_OF_INDIA_MSG = "Leg or stop is outside India"
 
@@ -106,7 +110,11 @@ async def groundedness(it: Itinerary, kb: KnowledgeBase, llm: LLMClient) -> list
     if claims:
         prompt = (f"{UNTRUSTED_NOTICE}\nFor each numbered claim, say whether the paired source supports it. "
                   "Return indices of unsupported claims.\n" + "\n".join(f"{i}. CLAIM: {c}\nSOURCE: {s}" for i, (c, s) in enumerate(zip(claims, srcs))))
-        report, _ = await llm.generate_structured(prompt, GroundednessReport)
+        try:
+            report, _ = await llm.generate_structured(prompt, GroundednessReport)
+        except Exception:  # the LLM groundedness pass is advisory; never fail the whole plan because of it
+            logger.warning("LLM groundedness check failed; relying on deterministic checks", exc_info=True)
+            return out
         for i in report.unsupported:
             if 0 <= i < len(claims):
                 out.append(_v("ungrounded_claim", "warn", f"LLM groundedness check: '{claims[i]}' unsupported", "research"))

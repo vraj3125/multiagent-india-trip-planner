@@ -6,6 +6,7 @@ from enum import Enum
 from functools import lru_cache
 
 from pydantic import Field
+from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 logger = logging.getLogger(__name__)
@@ -27,6 +28,12 @@ class Settings(BaseSettings):
     gemini_api_key: str = ""
     gemini_model: str = ""
     llm_mode: Mode = Mode.REAL
+
+    @field_validator("gemini_model", "gemini_api_key", mode="before")
+    @classmethod
+    def _clean(cls, v: object) -> object:
+        """Strip stray whitespace/quotes (and a trailing dot on model ids) from pasted environment values."""
+        return v.strip().strip("\"'").strip().rstrip(".") if isinstance(v, str) else v
 
     ors_api_key: str = ""
     ors_base_url: str = "https://api.heigit.org"
