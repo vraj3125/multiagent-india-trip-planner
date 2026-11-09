@@ -11,6 +11,8 @@ export interface ChatMessage {
 
 interface TripStore {
   tripId: string | null;
+  /** Set while the backend waits for the answer to a clarifying question; the next plan call completes that request. */
+  pendingTripId: string | null;
   itinerary: Itinerary | null;
   status: string | null;
   viewVersion: number | null;
@@ -38,6 +40,7 @@ let counter = 0;
 
 export const useTripStore = create<TripStore>((set) => ({
   tripId: null,
+  pendingTripId: null,
   itinerary: null,
   status: null,
   viewVersion: null,
@@ -62,5 +65,5 @@ export const useTripStore = create<TripStore>((set) => ({
   selectSource: (selectedSource) => set({ selectedSource }),
   setViewVersion: (viewVersion) => set({ viewVersion }),
   setProgress: (progress) => set({ progress }),
-  reset: () => set({ tripId: null, itinerary: null, status: null, viewVersion: null, view: "plan", approvedVersion: null, approvedAt: null, booking: null, justApproved: false, selectedSource: null, messages: [], progress: [] }),
+  reset: () => set({ tripId: null, pendingTripId: null, itinerary: null, status: null, viewVersion: null, view: "plan", approvedVersion: null, approvedAt: null, booking: null, justApproved: false, selectedSource: null, messages: [], progress: [] }),
 }));

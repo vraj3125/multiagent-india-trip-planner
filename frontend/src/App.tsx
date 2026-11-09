@@ -8,6 +8,7 @@ import { Landing } from "@/components/Landing";
 import { MapView } from "@/components/MapView";
 import { StayFoodPanel } from "@/components/StayFoodPanel";
 import { TripsPage } from "@/components/TripsPage";
+import { RequestMatch } from "@/components/RequestMatch";
 import { TripSummary } from "@/components/TripSummary";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -87,6 +88,7 @@ export default function App() {
         <Landing
           onPlan={(t) => send(t)}
           planning={planning}
+          awaitingAnswer={!!s.pendingTripId}
           events={s.progress}
           notice={s.messages.length && s.messages[s.messages.length - 1].role === "assistant" ? s.messages[s.messages.length - 1] : null}
         />
@@ -103,6 +105,7 @@ export default function App() {
             </div>
           )}
           <TripSummary itinerary={shown} busy={busy} onComfort={(c) => send(`set comfort to ${c}`, `Set stay and food budget to ${c === "mid" ? "Comfort" : c}`)} />
+          <RequestMatch itinerary={shown} />
           {busy && (
             <div className="rounded-xl bg-sky px-3 py-2 text-sm" role="status">
               Updating your plan…
