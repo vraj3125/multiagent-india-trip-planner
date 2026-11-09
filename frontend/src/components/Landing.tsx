@@ -18,9 +18,11 @@ interface Props {
   onPlan: (text: string) => void;
   planning: boolean;
   events: AgentEvent[];
+  /** Latest assistant reply (a clarifying question or refusal) shown before any itinerary exists. */
+  notice?: { text: string; tone?: string } | null;
 }
 
-export function Landing({ onPlan, planning, events }: Props) {
+export function Landing({ onPlan, planning, events, notice }: Props) {
   const [text, setText] = useState("");
 
   function submit(e: FormEvent) {
@@ -67,6 +69,12 @@ export function Landing({ onPlan, planning, events }: Props) {
               </div>
             )}
           </form>
+
+          {!planning && notice?.text && (
+            <p role="status" data-testid="landing-notice" className="mt-3 rounded-xl bg-white/90 px-4 py-3 text-sm font-medium text-slate-900 shadow-soft">
+              {notice.text}
+            </p>
+          )}
 
           {!planning && (
             <div className="mt-4 flex flex-wrap gap-2">

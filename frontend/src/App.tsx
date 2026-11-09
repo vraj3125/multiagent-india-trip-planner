@@ -84,7 +84,12 @@ export default function App() {
       {inTrips ? (
         <TripsPage />
       ) : !shown ? (
-        <Landing onPlan={(t) => send(t)} planning={planning} events={s.progress} />
+        <Landing
+          onPlan={(t) => send(t)}
+          planning={planning}
+          events={s.progress}
+          notice={s.messages.length && s.messages[s.messages.length - 1].role === "assistant" ? s.messages[s.messages.length - 1] : null}
+        />
       ) : (
         <div className="space-y-4">
           {latestApproved && (
