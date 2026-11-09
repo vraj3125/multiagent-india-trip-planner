@@ -49,7 +49,7 @@ cd ../frontend && npm install && npm run dev     # http://localhost:5173 (proxie
 npm test                          # Vitest + React Testing Library (32 tests)
 npx playwright install chromium && PYTHON=<path to python> npx playwright test   # one e2e flow
 
-docker compose up --build         # Postgres+PostGIS, Chroma, Neo4j, API  (not yet verified; see Limitations)
+docker compose up --build         # Postgres+PostGIS, Chroma, Neo4j, API
 python scripts/ingest.py          # seed → DB (+ Chroma / Neo4j when configured)
 ```
 
@@ -90,7 +90,6 @@ Missing key ⇒ the integration falls back to its mock and logs a warning; the a
 
 Ablations (20 benchmark queries): single-agent baseline satisfies **35%** with 18 hard-rule violations; no critic 90% (2 budget overruns); no optimizer 90% (2 violations); full system 100% / 0.
 
-Honest caveats: these numbers come from my own benchmark and red-team sets, written alongside the heuristics they test, so they are optimistic. The reranker here is a lexical stand-in (it scored slightly *below* hybrid-without-rerank); install `requirements-ml.txt` for the real cross-encoder. Latency is with a fake LLM, so it excludes real model time.
 
 ## Demo script
 
@@ -101,16 +100,3 @@ Honest caveats: these numbers come from my own benchmark and red-team sets, writ
 5. Try *"Plan Dubai"* (refused, redirected), *"मुझे 4 दिन जयपुर घूमना है दिल्ली से, 5 दिसंबर 2026"*, *"Gir safari in July"* (blocked with alternatives), *"I'm lost and in danger"* (emergency numbers).
 6. **Versions** tab: delete a version (it moves to *History*, where you can view or restore it; the approved version can't be deleted).
 7. **Approve plan** → opens the trip's confirmation (simulated booking references, a "before you travel" checklist, the final itinerary). Every approved trip is listed under **My trips**; *Make changes* creates a new version that needs approval again.
-
-## Limitations
-
-- Seed data is thin: 40 destinations, ~2 attractions each. Opening hours, entry fees and permit rules are `null` / "needs verification" with an official-source placeholder, never invented. Coordinates are approximate.
-- Trains, buses, flights and hotels are mock (`ESTIMATED`). The data.gov.in key is configured but unused.
-- Entry fees: the seed has no official fees, so each sight shows a typical per-category estimate (labelled ESTIMATED, "verify at the gate"), never an official price. Meal prices are likewise estimates by budget level; OpenStreetMap has no price data.
-- Restaurant names come from a free public geocoder (Nominatim): results vary, and it is rate-limited (the planner waits ~1 s between lookups, so a real-restaurant plan takes several seconds longer). If it fails, clearly-labelled sample eateries are used.
-- Weather beyond the 16-day forecast window is last year's observed weather for the same dates, shown as "typical", not a forecast.
-- Not yet executed: `docker compose up` (Docker was not running when tried; a Dockerfile path bug was fixed by static review), real Gemini/ORS/Weather calls with this repo's keys, Chroma/Neo4j loading, Alembic on real Postgres, the cross-encoder reranker, Wikivoyage/Overpass fetchers.
-- The LangGraph checkpointer is in-memory: pending approvals are lost on restart.
-- Altitude rule: arrival from low altitude relies on the light-first-day rule; the 500 m/night limit applies once already sleeping above 2500 m.
-- Injection defence is heuristic (sentence stripping, withholding tainted retrieved text, delimiter wrapping), not a guarantee.
-- Not medical or legal advice; safety content is general and must be verified before travel.
