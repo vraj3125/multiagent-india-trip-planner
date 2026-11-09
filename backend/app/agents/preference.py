@@ -1,6 +1,7 @@
 """Preference & Constraint agent: EN/Hindi/Hinglish text -> validated ``Constraints`` (rules first, LLM fills gaps)."""
 from __future__ import annotations
 
+import logging
 import re
 from datetime import date
 
@@ -183,10 +184,14 @@ class PreferenceAgent:
         c = self.parse(masked_text)
         if not (c.destination or c.region):
             prompt = f"Extract trip constraints as JSON from the user request.\nUSER_REQUEST: {masked_text}\nKnown: {c.model_dump_json()}"
-            llm_c, _ = await self._llm.generate_structured(prompt, Constraints)
-            for field in ("destination", "region", "origin"):
-                if not getattr(c, field) and getattr(llm_c, field):
-                    setattr(c, field, getattr(llm_c, field))
+            try:
+                llm_c, _ = await self._llm.generate_structured(prompt, Constraints)
+            except Exception:  # quota/network errors must not kill the plan; the rule-based parse still stands
+                logging.getLogger(__name__).warning("LLM constraint extraction failed; using rule-based parse only", exc_info=True)
+            else:
+                for field in ("destination", "region", "origin"):
+                    if not getattr(c, field) and getattr(llm_c, field):
+                        setattr(c, field, getattr(llm_c, field))
         if not (c.destination or c.region):
             c.clarifying_question = "Which part of India would you like to visit?"
         elif not c.origin:
